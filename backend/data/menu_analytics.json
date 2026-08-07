@@ -1,0 +1,2378 @@
+{
+  "kpis": {
+    "total_revenue": "3335883",
+    "total_profit": "2019543",
+    "avg_order_value": 555.98,
+    "total_orders": 6000,
+    "overall_margin_pct": 60.54
+  },
+  "items": [
+    {
+      "item_id": 1,
+      "item_name": "Margherita Pizza",
+      "total_qty": 588,
+      "total_revenue": 164640,
+      "num_orders": 393,
+      "sales_velocity": 1.62,
+      "category": "Pizza",
+      "ingredient_cost": 120,
+      "selling_price": 280,
+      "contribution_margin": 160,
+      "margin_pct": 57.14,
+      "total_profit": 94080,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.51,
+      "profitability_score": 0.74,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 2,
+      "item_name": "Paneer Pizza",
+      "total_qty": 666,
+      "total_revenue": 213120,
+      "num_orders": 450,
+      "sales_velocity": 1.83,
+      "category": "Pizza",
+      "ingredient_cost": 150,
+      "selling_price": 320,
+      "contribution_margin": 170,
+      "margin_pct": 53.12,
+      "total_profit": 113220,
+      "sentiment_score": 0.72,
+      "popularity_score": 0.54,
+      "profitability_score": 0.89,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 3,
+      "item_name": "Chicken Pizza",
+      "total_qty": 449,
+      "total_revenue": 170620,
+      "num_orders": 304,
+      "sales_velocity": 1.23,
+      "category": "Pizza",
+      "ingredient_cost": 180,
+      "selling_price": 380,
+      "contribution_margin": 200,
+      "margin_pct": 52.63,
+      "total_profit": 89800,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.44,
+      "profitability_score": 0.71,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 4,
+      "item_name": "BBQ Pizza",
+      "total_qty": 461,
+      "total_revenue": 165960,
+      "num_orders": 304,
+      "sales_velocity": 1.27,
+      "category": "Pizza",
+      "ingredient_cost": 170,
+      "selling_price": 360,
+      "contribution_margin": 190,
+      "margin_pct": 52.78,
+      "total_profit": 87590,
+      "sentiment_score": 0.79,
+      "popularity_score": 0.46,
+      "profitability_score": 0.69,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 5,
+      "item_name": "Veg Burger",
+      "total_qty": 859,
+      "total_revenue": 127991,
+      "num_orders": 595,
+      "sales_velocity": 2.36,
+      "category": "Burger",
+      "ingredient_cost": 60,
+      "selling_price": 149,
+      "contribution_margin": 89,
+      "margin_pct": 59.73,
+      "total_profit": 76451,
+      "sentiment_score": 0.75,
+      "popularity_score": 0.64,
+      "profitability_score": 0.6,
+      "classification": "Star"
+    },
+    {
+      "item_id": 6,
+      "item_name": "Chicken Burger",
+      "total_qty": 1050,
+      "total_revenue": 208950,
+      "num_orders": 704,
+      "sales_velocity": 2.88,
+      "category": "Burger",
+      "ingredient_cost": 90,
+      "selling_price": 199,
+      "contribution_margin": 109,
+      "margin_pct": 54.77,
+      "total_profit": 114450,
+      "sentiment_score": 0.7,
+      "popularity_score": 0.72,
+      "profitability_score": 0.9,
+      "classification": "Star"
+    },
+    {
+      "item_id": 7,
+      "item_name": "Double Patty Burger",
+      "total_qty": 656,
+      "total_revenue": 163344,
+      "num_orders": 424,
+      "sales_velocity": 1.8,
+      "category": "Burger",
+      "ingredient_cost": 120,
+      "selling_price": 249,
+      "contribution_margin": 129,
+      "margin_pct": 51.81,
+      "total_profit": 84624,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.54,
+      "profitability_score": 0.67,
+      "classification": "Star"
+    },
+    {
+      "item_id": 8,
+      "item_name": "Classic Fries",
+      "total_qty": 1150,
+      "total_revenue": 90850,
+      "num_orders": 775,
+      "sales_velocity": 3.16,
+      "category": "Sides",
+      "ingredient_cost": 25,
+      "selling_price": 79,
+      "contribution_margin": 54,
+      "margin_pct": 68.35,
+      "total_profit": 62100,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.78,
+      "profitability_score": 0.49,
+      "classification": "Star"
+    },
+    {
+      "item_id": 9,
+      "item_name": "Peri Peri Fries",
+      "total_qty": 830,
+      "total_revenue": 82170,
+      "num_orders": 544,
+      "sales_velocity": 2.28,
+      "category": "Sides",
+      "ingredient_cost": 30,
+      "selling_price": 99,
+      "contribution_margin": 69,
+      "margin_pct": 69.7,
+      "total_profit": 57270,
+      "sentiment_score": 0.7,
+      "popularity_score": 0.61,
+      "profitability_score": 0.45,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 10,
+      "item_name": "Onion Rings",
+      "total_qty": 478,
+      "total_revenue": 32982,
+      "num_orders": 318,
+      "sales_velocity": 1.31,
+      "category": "Sides",
+      "ingredient_cost": 20,
+      "selling_price": 69,
+      "contribution_margin": 49,
+      "margin_pct": 71.01,
+      "total_profit": 23422,
+      "sentiment_score": 0.81,
+      "popularity_score": 0.48,
+      "profitability_score": 0.18,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 11,
+      "item_name": "Coke",
+      "total_qty": 1443,
+      "total_revenue": 86580,
+      "num_orders": 949,
+      "sales_velocity": 3.96,
+      "category": "Beverage",
+      "ingredient_cost": 15,
+      "selling_price": 60,
+      "contribution_margin": 45,
+      "margin_pct": 75.0,
+      "total_profit": 64935,
+      "sentiment_score": 0.73,
+      "popularity_score": 0.92,
+      "profitability_score": 0.51,
+      "classification": "Star"
+    },
+    {
+      "item_id": 12,
+      "item_name": "Pepsi",
+      "total_qty": 1113,
+      "total_revenue": 66780,
+      "num_orders": 748,
+      "sales_velocity": 3.06,
+      "category": "Beverage",
+      "ingredient_cost": 15,
+      "selling_price": 60,
+      "contribution_margin": 45,
+      "margin_pct": 75.0,
+      "total_profit": 50085,
+      "sentiment_score": 0.73,
+      "popularity_score": 0.76,
+      "profitability_score": 0.4,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 13,
+      "item_name": "Mango Lassi",
+      "total_qty": 688,
+      "total_revenue": 61232,
+      "num_orders": 465,
+      "sales_velocity": 1.89,
+      "category": "Beverage",
+      "ingredient_cost": 30,
+      "selling_price": 89,
+      "contribution_margin": 59,
+      "margin_pct": 66.29,
+      "total_profit": 40592,
+      "sentiment_score": 0.68,
+      "popularity_score": 0.54,
+      "profitability_score": 0.32,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 14,
+      "item_name": "Cold Coffee",
+      "total_qty": 623,
+      "total_revenue": 68530,
+      "num_orders": 399,
+      "sales_velocity": 1.71,
+      "category": "Beverage",
+      "ingredient_cost": 40,
+      "selling_price": 110,
+      "contribution_margin": 70,
+      "margin_pct": 63.64,
+      "total_profit": 43610,
+      "sentiment_score": 0.71,
+      "popularity_score": 0.52,
+      "profitability_score": 0.34,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 15,
+      "item_name": "Fresh Lime Soda",
+      "total_qty": 436,
+      "total_revenue": 30084,
+      "num_orders": 296,
+      "sales_velocity": 1.2,
+      "category": "Beverage",
+      "ingredient_cost": 20,
+      "selling_price": 69,
+      "contribution_margin": 49,
+      "margin_pct": 71.01,
+      "total_profit": 21364,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.44,
+      "profitability_score": 0.17,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 16,
+      "item_name": "Chocolate Lava Cake",
+      "total_qty": 520,
+      "total_revenue": 77480,
+      "num_orders": 328,
+      "sales_velocity": 1.43,
+      "category": "Dessert",
+      "ingredient_cost": 55,
+      "selling_price": 149,
+      "contribution_margin": 94,
+      "margin_pct": 63.09,
+      "total_profit": 48880,
+      "sentiment_score": 0.71,
+      "popularity_score": 0.46,
+      "profitability_score": 0.39,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 17,
+      "item_name": "Gulab Jamun",
+      "total_qty": 865,
+      "total_revenue": 68335,
+      "num_orders": 585,
+      "sales_velocity": 2.38,
+      "category": "Dessert",
+      "ingredient_cost": 25,
+      "selling_price": 79,
+      "contribution_margin": 54,
+      "margin_pct": 68.35,
+      "total_profit": 46710,
+      "sentiment_score": 0.72,
+      "popularity_score": 0.64,
+      "profitability_score": 0.37,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 18,
+      "item_name": "Ice Cream Sundae",
+      "total_qty": 595,
+      "total_revenue": 70805,
+      "num_orders": 390,
+      "sales_velocity": 1.63,
+      "category": "Dessert",
+      "ingredient_cost": 45,
+      "selling_price": 119,
+      "contribution_margin": 74,
+      "margin_pct": 62.18,
+      "total_profit": 44030,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.51,
+      "profitability_score": 0.35,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 19,
+      "item_name": "Paneer Tikka",
+      "total_qty": 911,
+      "total_revenue": 208619,
+      "num_orders": 632,
+      "sales_velocity": 2.5,
+      "category": "Starter",
+      "ingredient_cost": 90,
+      "selling_price": 229,
+      "contribution_margin": 139,
+      "margin_pct": 60.7,
+      "total_profit": 126629,
+      "sentiment_score": 0.63,
+      "popularity_score": 0.63,
+      "profitability_score": 1.0,
+      "classification": "Star"
+    },
+    {
+      "item_id": 20,
+      "item_name": "Chicken Wings",
+      "total_qty": 686,
+      "total_revenue": 184534,
+      "num_orders": 464,
+      "sales_velocity": 1.88,
+      "category": "Starter",
+      "ingredient_cost": 110,
+      "selling_price": 269,
+      "contribution_margin": 159,
+      "margin_pct": 59.11,
+      "total_profit": 109074,
+      "sentiment_score": 0.7,
+      "popularity_score": 0.54,
+      "profitability_score": 0.86,
+      "classification": "Star"
+    },
+    {
+      "item_id": 21,
+      "item_name": "Veg Spring Rolls",
+      "total_qty": 573,
+      "total_revenue": 73917,
+      "num_orders": 384,
+      "sales_velocity": 1.57,
+      "category": "Starter",
+      "ingredient_cost": 50,
+      "selling_price": 129,
+      "contribution_margin": 79,
+      "margin_pct": 61.24,
+      "total_profit": 45267,
+      "sentiment_score": 0.76,
+      "popularity_score": 0.51,
+      "profitability_score": 0.36,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 22,
+      "item_name": "Garlic Bread",
+      "total_qty": 1035,
+      "total_revenue": 92115,
+      "num_orders": 678,
+      "sales_velocity": 2.84,
+      "category": "Sides",
+      "ingredient_cost": 30,
+      "selling_price": 89,
+      "contribution_margin": 59,
+      "margin_pct": 66.29,
+      "total_profit": 61065,
+      "sentiment_score": 0.75,
+      "popularity_score": 0.73,
+      "profitability_score": 0.48,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 23,
+      "item_name": "Cheese Garlic Bread",
+      "total_qty": 784,
+      "total_revenue": 85456,
+      "num_orders": 529,
+      "sales_velocity": 2.15,
+      "category": "Sides",
+      "ingredient_cost": 40,
+      "selling_price": 109,
+      "contribution_margin": 69,
+      "margin_pct": 63.3,
+      "total_profit": 54096,
+      "sentiment_score": 0.71,
+      "popularity_score": 0.6,
+      "profitability_score": 0.43,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 24,
+      "item_name": "Pasta Arrabiata",
+      "total_qty": 500,
+      "total_revenue": 119500,
+      "num_orders": 334,
+      "sales_velocity": 1.37,
+      "category": "Pasta",
+      "ingredient_cost": 100,
+      "selling_price": 239,
+      "contribution_margin": 139,
+      "margin_pct": 58.16,
+      "total_profit": 69500,
+      "sentiment_score": 0.75,
+      "popularity_score": 0.47,
+      "profitability_score": 0.55,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 25,
+      "item_name": "White Sauce Pasta",
+      "total_qty": 407,
+      "total_revenue": 105413,
+      "num_orders": 282,
+      "sales_velocity": 1.12,
+      "category": "Pasta",
+      "ingredient_cost": 110,
+      "selling_price": 259,
+      "contribution_margin": 149,
+      "margin_pct": 57.53,
+      "total_profit": 60643,
+      "sentiment_score": 0.68,
+      "popularity_score": 0.4,
+      "profitability_score": 0.48,
+      "classification": "Dog"
+    },
+    {
+      "item_id": 26,
+      "item_name": "Dal Tadka",
+      "total_qty": 714,
+      "total_revenue": 113526,
+      "num_orders": 475,
+      "sales_velocity": 1.96,
+      "category": "Indian",
+      "ingredient_cost": 50,
+      "selling_price": 159,
+      "contribution_margin": 109,
+      "margin_pct": 68.55,
+      "total_profit": 77826,
+      "sentiment_score": 0.74,
+      "popularity_score": 0.57,
+      "profitability_score": 0.62,
+      "classification": "Star"
+    },
+    {
+      "item_id": 27,
+      "item_name": "Paneer Butter Masala",
+      "total_qty": 587,
+      "total_revenue": 152033,
+      "num_orders": 384,
+      "sales_velocity": 1.61,
+      "category": "Indian",
+      "ingredient_cost": 100,
+      "selling_price": 259,
+      "contribution_margin": 159,
+      "margin_pct": 61.39,
+      "total_profit": 93333,
+      "sentiment_score": 0.78,
+      "popularity_score": 0.52,
+      "profitability_score": 0.74,
+      "classification": "Puzzle"
+    },
+    {
+      "item_id": 28,
+      "item_name": "Butter Naan",
+      "total_qty": 1055,
+      "total_revenue": 51695,
+      "num_orders": 716,
+      "sales_velocity": 2.9,
+      "category": "Indian",
+      "ingredient_cost": 20,
+      "selling_price": 49,
+      "contribution_margin": 29,
+      "margin_pct": 59.18,
+      "total_profit": 30595,
+      "sentiment_score": 0.76,
+      "popularity_score": 0.74,
+      "profitability_score": 0.24,
+      "classification": "Plow Horse"
+    },
+    {
+      "item_id": 29,
+      "item_name": "Jeera Rice",
+      "total_qty": 798,
+      "total_revenue": 102942,
+      "num_orders": 522,
+      "sales_velocity": 2.19,
+      "category": "Indian",
+      "ingredient_cost": 40,
+      "selling_price": 129,
+      "contribution_margin": 89,
+      "margin_pct": 68.99,
+      "total_profit": 71022,
+      "sentiment_score": 0.69,
+      "popularity_score": 0.59,
+      "profitability_score": 0.56,
+      "classification": "Star"
+    },
+    {
+      "item_id": 30,
+      "item_name": "Veg Thali",
+      "total_qty": 320,
+      "total_revenue": 95680,
+      "num_orders": 208,
+      "sales_velocity": 0.88,
+      "category": "Indian",
+      "ingredient_cost": 120,
+      "selling_price": 299,
+      "contribution_margin": 179,
+      "margin_pct": 59.87,
+      "total_profit": 57280,
+      "sentiment_score": 0.7,
+      "popularity_score": 0.37,
+      "profitability_score": 0.45,
+      "classification": "Dog"
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2024-01-01",
+      "revenue": 7299,
+      "profit": 4339
+    },
+    {
+      "date": "2024-01-02",
+      "revenue": 9068,
+      "profit": 5423
+    },
+    {
+      "date": "2024-01-03",
+      "revenue": 8695,
+      "profit": 5415
+    },
+    {
+      "date": "2024-01-04",
+      "revenue": 10475,
+      "profit": 6415
+    },
+    {
+      "date": "2024-01-05",
+      "revenue": 8829,
+      "profit": 5229
+    },
+    {
+      "date": "2024-01-06",
+      "revenue": 10452,
+      "profit": 6237
+    },
+    {
+      "date": "2024-01-07",
+      "revenue": 6468,
+      "profit": 3828
+    },
+    {
+      "date": "2024-01-08",
+      "revenue": 8851,
+      "profit": 5416
+    },
+    {
+      "date": "2024-01-09",
+      "revenue": 8481,
+      "profit": 5261
+    },
+    {
+      "date": "2024-01-10",
+      "revenue": 5927,
+      "profit": 3662
+    },
+    {
+      "date": "2024-01-11",
+      "revenue": 6664,
+      "profit": 3849
+    },
+    {
+      "date": "2024-01-12",
+      "revenue": 10923,
+      "profit": 6663
+    },
+    {
+      "date": "2024-01-13",
+      "revenue": 11171,
+      "profit": 6856
+    },
+    {
+      "date": "2024-01-14",
+      "revenue": 5889,
+      "profit": 3439
+    },
+    {
+      "date": "2024-01-15",
+      "revenue": 7990,
+      "profit": 4755
+    },
+    {
+      "date": "2024-01-16",
+      "revenue": 13841,
+      "profit": 8321
+    },
+    {
+      "date": "2024-01-17",
+      "revenue": 16052,
+      "profit": 9547
+    },
+    {
+      "date": "2024-01-18",
+      "revenue": 5843,
+      "profit": 3688
+    },
+    {
+      "date": "2024-01-19",
+      "revenue": 10269,
+      "profit": 6129
+    },
+    {
+      "date": "2024-01-20",
+      "revenue": 6977,
+      "profit": 4367
+    },
+    {
+      "date": "2024-01-21",
+      "revenue": 8194,
+      "profit": 5059
+    },
+    {
+      "date": "2024-01-22",
+      "revenue": 14308,
+      "profit": 8518
+    },
+    {
+      "date": "2024-01-23",
+      "revenue": 7658,
+      "profit": 4723
+    },
+    {
+      "date": "2024-01-24",
+      "revenue": 11604,
+      "profit": 7044
+    },
+    {
+      "date": "2024-01-25",
+      "revenue": 6025,
+      "profit": 3800
+    },
+    {
+      "date": "2024-01-26",
+      "revenue": 11996,
+      "profit": 7176
+    },
+    {
+      "date": "2024-01-27",
+      "revenue": 5287,
+      "profit": 3167
+    },
+    {
+      "date": "2024-01-28",
+      "revenue": 12102,
+      "profit": 7412
+    },
+    {
+      "date": "2024-01-29",
+      "revenue": 9645,
+      "profit": 5835
+    },
+    {
+      "date": "2024-01-30",
+      "revenue": 10994,
+      "profit": 6574
+    },
+    {
+      "date": "2024-01-31",
+      "revenue": 13042,
+      "profit": 7842
+    },
+    {
+      "date": "2024-02-01",
+      "revenue": 3787,
+      "profit": 2317
+    },
+    {
+      "date": "2024-02-02",
+      "revenue": 9039,
+      "profit": 5579
+    },
+    {
+      "date": "2024-02-03",
+      "revenue": 10362,
+      "profit": 6207
+    },
+    {
+      "date": "2024-02-04",
+      "revenue": 8339,
+      "profit": 5329
+    },
+    {
+      "date": "2024-02-05",
+      "revenue": 7910,
+      "profit": 4830
+    },
+    {
+      "date": "2024-02-06",
+      "revenue": 9601,
+      "profit": 5796
+    },
+    {
+      "date": "2024-02-07",
+      "revenue": 10967,
+      "profit": 6752
+    },
+    {
+      "date": "2024-02-08",
+      "revenue": 9902,
+      "profit": 5957
+    },
+    {
+      "date": "2024-02-09",
+      "revenue": 12190,
+      "profit": 7465
+    },
+    {
+      "date": "2024-02-10",
+      "revenue": 6505,
+      "profit": 3995
+    },
+    {
+      "date": "2024-02-11",
+      "revenue": 9835,
+      "profit": 5925
+    },
+    {
+      "date": "2024-02-12",
+      "revenue": 6076,
+      "profit": 3721
+    },
+    {
+      "date": "2024-02-13",
+      "revenue": 12374,
+      "profit": 7824
+    },
+    {
+      "date": "2024-02-14",
+      "revenue": 3909,
+      "profit": 2489
+    },
+    {
+      "date": "2024-02-15",
+      "revenue": 9300,
+      "profit": 5670
+    },
+    {
+      "date": "2024-02-16",
+      "revenue": 9275,
+      "profit": 5580
+    },
+    {
+      "date": "2024-02-17",
+      "revenue": 11303,
+      "profit": 6773
+    },
+    {
+      "date": "2024-02-18",
+      "revenue": 7708,
+      "profit": 4728
+    },
+    {
+      "date": "2024-02-19",
+      "revenue": 9424,
+      "profit": 5669
+    },
+    {
+      "date": "2024-02-20",
+      "revenue": 7665,
+      "profit": 4635
+    },
+    {
+      "date": "2024-02-21",
+      "revenue": 6719,
+      "profit": 3944
+    },
+    {
+      "date": "2024-02-22",
+      "revenue": 9147,
+      "profit": 5672
+    },
+    {
+      "date": "2024-02-23",
+      "revenue": 11086,
+      "profit": 6771
+    },
+    {
+      "date": "2024-02-24",
+      "revenue": 9662,
+      "profit": 5747
+    },
+    {
+      "date": "2024-02-25",
+      "revenue": 13978,
+      "profit": 8323
+    },
+    {
+      "date": "2024-02-26",
+      "revenue": 8381,
+      "profit": 5221
+    },
+    {
+      "date": "2024-02-27",
+      "revenue": 7124,
+      "profit": 4329
+    },
+    {
+      "date": "2024-02-28",
+      "revenue": 7653,
+      "profit": 4638
+    },
+    {
+      "date": "2024-02-29",
+      "revenue": 11202,
+      "profit": 6767
+    },
+    {
+      "date": "2024-03-01",
+      "revenue": 6888,
+      "profit": 4363
+    },
+    {
+      "date": "2024-03-02",
+      "revenue": 9834,
+      "profit": 5829
+    },
+    {
+      "date": "2024-03-03",
+      "revenue": 9498,
+      "profit": 5723
+    },
+    {
+      "date": "2024-03-04",
+      "revenue": 12316,
+      "profit": 7481
+    },
+    {
+      "date": "2024-03-05",
+      "revenue": 11650,
+      "profit": 6915
+    },
+    {
+      "date": "2024-03-06",
+      "revenue": 6113,
+      "profit": 3878
+    },
+    {
+      "date": "2024-03-07",
+      "revenue": 10339,
+      "profit": 6319
+    },
+    {
+      "date": "2024-03-08",
+      "revenue": 9464,
+      "profit": 5674
+    },
+    {
+      "date": "2024-03-09",
+      "revenue": 3395,
+      "profit": 2115
+    },
+    {
+      "date": "2024-03-10",
+      "revenue": 7121,
+      "profit": 4306
+    },
+    {
+      "date": "2024-03-11",
+      "revenue": 5981,
+      "profit": 3716
+    },
+    {
+      "date": "2024-03-12",
+      "revenue": 7419,
+      "profit": 4509
+    },
+    {
+      "date": "2024-03-13",
+      "revenue": 6623,
+      "profit": 3983
+    },
+    {
+      "date": "2024-03-14",
+      "revenue": 16914,
+      "profit": 10014
+    },
+    {
+      "date": "2024-03-15",
+      "revenue": 3982,
+      "profit": 2397
+    },
+    {
+      "date": "2024-03-16",
+      "revenue": 9057,
+      "profit": 5512
+    },
+    {
+      "date": "2024-03-17",
+      "revenue": 8310,
+      "profit": 5170
+    },
+    {
+      "date": "2024-03-18",
+      "revenue": 9862,
+      "profit": 5872
+    },
+    {
+      "date": "2024-03-19",
+      "revenue": 13475,
+      "profit": 7910
+    },
+    {
+      "date": "2024-03-20",
+      "revenue": 8087,
+      "profit": 4887
+    },
+    {
+      "date": "2024-03-21",
+      "revenue": 12674,
+      "profit": 7389
+    },
+    {
+      "date": "2024-03-22",
+      "revenue": 7355,
+      "profit": 4585
+    },
+    {
+      "date": "2024-03-23",
+      "revenue": 10430,
+      "profit": 6345
+    },
+    {
+      "date": "2024-03-24",
+      "revenue": 12606,
+      "profit": 7851
+    },
+    {
+      "date": "2024-03-25",
+      "revenue": 7436,
+      "profit": 4726
+    },
+    {
+      "date": "2024-03-26",
+      "revenue": 10060,
+      "profit": 6265
+    },
+    {
+      "date": "2024-03-27",
+      "revenue": 9330,
+      "profit": 5790
+    },
+    {
+      "date": "2024-03-28",
+      "revenue": 10204,
+      "profit": 6104
+    },
+    {
+      "date": "2024-03-29",
+      "revenue": 10346,
+      "profit": 6351
+    },
+    {
+      "date": "2024-03-30",
+      "revenue": 5645,
+      "profit": 3445
+    },
+    {
+      "date": "2024-03-31",
+      "revenue": 8551,
+      "profit": 5176
+    },
+    {
+      "date": "2024-04-01",
+      "revenue": 11116,
+      "profit": 6806
+    },
+    {
+      "date": "2024-04-02",
+      "revenue": 9169,
+      "profit": 5539
+    },
+    {
+      "date": "2024-04-03",
+      "revenue": 8903,
+      "profit": 5433
+    },
+    {
+      "date": "2024-04-04",
+      "revenue": 5301,
+      "profit": 3246
+    },
+    {
+      "date": "2024-04-05",
+      "revenue": 10522,
+      "profit": 6317
+    },
+    {
+      "date": "2024-04-06",
+      "revenue": 7608,
+      "profit": 4613
+    },
+    {
+      "date": "2024-04-07",
+      "revenue": 7731,
+      "profit": 4711
+    },
+    {
+      "date": "2024-04-08",
+      "revenue": 8604,
+      "profit": 5299
+    },
+    {
+      "date": "2024-04-09",
+      "revenue": 8165,
+      "profit": 5025
+    },
+    {
+      "date": "2024-04-10",
+      "revenue": 8955,
+      "profit": 5435
+    },
+    {
+      "date": "2024-04-11",
+      "revenue": 8239,
+      "profit": 5034
+    },
+    {
+      "date": "2024-04-12",
+      "revenue": 8772,
+      "profit": 5177
+    },
+    {
+      "date": "2024-04-13",
+      "revenue": 8186,
+      "profit": 4796
+    },
+    {
+      "date": "2024-04-14",
+      "revenue": 10764,
+      "profit": 6479
+    },
+    {
+      "date": "2024-04-15",
+      "revenue": 6685,
+      "profit": 3965
+    },
+    {
+      "date": "2024-04-16",
+      "revenue": 7393,
+      "profit": 4583
+    },
+    {
+      "date": "2024-04-17",
+      "revenue": 10566,
+      "profit": 6301
+    },
+    {
+      "date": "2024-04-18",
+      "revenue": 13913,
+      "profit": 8593
+    },
+    {
+      "date": "2024-04-19",
+      "revenue": 7804,
+      "profit": 4704
+    },
+    {
+      "date": "2024-04-20",
+      "revenue": 7485,
+      "profit": 4400
+    },
+    {
+      "date": "2024-04-21",
+      "revenue": 11167,
+      "profit": 6717
+    },
+    {
+      "date": "2024-04-22",
+      "revenue": 9259,
+      "profit": 5724
+    },
+    {
+      "date": "2024-04-23",
+      "revenue": 8075,
+      "profit": 4930
+    },
+    {
+      "date": "2024-04-24",
+      "revenue": 12288,
+      "profit": 7403
+    },
+    {
+      "date": "2024-04-25",
+      "revenue": 12827,
+      "profit": 7627
+    },
+    {
+      "date": "2024-04-26",
+      "revenue": 6446,
+      "profit": 3901
+    },
+    {
+      "date": "2024-04-27",
+      "revenue": 9136,
+      "profit": 5401
+    },
+    {
+      "date": "2024-04-28",
+      "revenue": 7323,
+      "profit": 4498
+    },
+    {
+      "date": "2024-04-29",
+      "revenue": 4579,
+      "profit": 2799
+    },
+    {
+      "date": "2024-04-30",
+      "revenue": 12169,
+      "profit": 7359
+    },
+    {
+      "date": "2024-05-01",
+      "revenue": 11014,
+      "profit": 6744
+    },
+    {
+      "date": "2024-05-02",
+      "revenue": 9683,
+      "profit": 5883
+    },
+    {
+      "date": "2024-05-03",
+      "revenue": 9227,
+      "profit": 5492
+    },
+    {
+      "date": "2024-05-04",
+      "revenue": 5787,
+      "profit": 3467
+    },
+    {
+      "date": "2024-05-05",
+      "revenue": 11811,
+      "profit": 6881
+    },
+    {
+      "date": "2024-05-06",
+      "revenue": 6248,
+      "profit": 3923
+    },
+    {
+      "date": "2024-05-07",
+      "revenue": 12283,
+      "profit": 7393
+    },
+    {
+      "date": "2024-05-08",
+      "revenue": 10107,
+      "profit": 6097
+    },
+    {
+      "date": "2024-05-09",
+      "revenue": 9077,
+      "profit": 5397
+    },
+    {
+      "date": "2024-05-10",
+      "revenue": 9470,
+      "profit": 5720
+    },
+    {
+      "date": "2024-05-11",
+      "revenue": 5986,
+      "profit": 3806
+    },
+    {
+      "date": "2024-05-12",
+      "revenue": 6046,
+      "profit": 3711
+    },
+    {
+      "date": "2024-05-13",
+      "revenue": 9908,
+      "profit": 5953
+    },
+    {
+      "date": "2024-05-14",
+      "revenue": 9512,
+      "profit": 5802
+    },
+    {
+      "date": "2024-05-15",
+      "revenue": 8141,
+      "profit": 4826
+    },
+    {
+      "date": "2024-05-16",
+      "revenue": 8600,
+      "profit": 5200
+    },
+    {
+      "date": "2024-05-17",
+      "revenue": 4528,
+      "profit": 2713
+    },
+    {
+      "date": "2024-05-18",
+      "revenue": 6967,
+      "profit": 4197
+    },
+    {
+      "date": "2024-05-19",
+      "revenue": 4831,
+      "profit": 2941
+    },
+    {
+      "date": "2024-05-20",
+      "revenue": 15199,
+      "profit": 9044
+    },
+    {
+      "date": "2024-05-21",
+      "revenue": 10729,
+      "profit": 6539
+    },
+    {
+      "date": "2024-05-22",
+      "revenue": 14053,
+      "profit": 8433
+    },
+    {
+      "date": "2024-05-23",
+      "revenue": 8752,
+      "profit": 5412
+    },
+    {
+      "date": "2024-05-24",
+      "revenue": 6096,
+      "profit": 3751
+    },
+    {
+      "date": "2024-05-25",
+      "revenue": 8734,
+      "profit": 5364
+    },
+    {
+      "date": "2024-05-26",
+      "revenue": 7855,
+      "profit": 4975
+    },
+    {
+      "date": "2024-05-27",
+      "revenue": 5459,
+      "profit": 3194
+    },
+    {
+      "date": "2024-05-28",
+      "revenue": 12102,
+      "profit": 7417
+    },
+    {
+      "date": "2024-05-29",
+      "revenue": 9272,
+      "profit": 5497
+    },
+    {
+      "date": "2024-05-30",
+      "revenue": 15116,
+      "profit": 8921
+    },
+    {
+      "date": "2024-05-31",
+      "revenue": 8296,
+      "profit": 4991
+    },
+    {
+      "date": "2024-06-01",
+      "revenue": 5746,
+      "profit": 3411
+    },
+    {
+      "date": "2024-06-02",
+      "revenue": 7549,
+      "profit": 4594
+    },
+    {
+      "date": "2024-06-03",
+      "revenue": 6477,
+      "profit": 3952
+    },
+    {
+      "date": "2024-06-04",
+      "revenue": 6394,
+      "profit": 3954
+    },
+    {
+      "date": "2024-06-05",
+      "revenue": 6028,
+      "profit": 3678
+    },
+    {
+      "date": "2024-06-06",
+      "revenue": 5687,
+      "profit": 3622
+    },
+    {
+      "date": "2024-06-07",
+      "revenue": 8240,
+      "profit": 4855
+    },
+    {
+      "date": "2024-06-08",
+      "revenue": 11222,
+      "profit": 6882
+    },
+    {
+      "date": "2024-06-09",
+      "revenue": 8195,
+      "profit": 4985
+    },
+    {
+      "date": "2024-06-10",
+      "revenue": 8251,
+      "profit": 5026
+    },
+    {
+      "date": "2024-06-11",
+      "revenue": 6489,
+      "profit": 3824
+    },
+    {
+      "date": "2024-06-12",
+      "revenue": 10667,
+      "profit": 6467
+    },
+    {
+      "date": "2024-06-13",
+      "revenue": 5676,
+      "profit": 3576
+    },
+    {
+      "date": "2024-06-14",
+      "revenue": 11820,
+      "profit": 7250
+    },
+    {
+      "date": "2024-06-15",
+      "revenue": 11734,
+      "profit": 7229
+    },
+    {
+      "date": "2024-06-16",
+      "revenue": 8114,
+      "profit": 5009
+    },
+    {
+      "date": "2024-06-17",
+      "revenue": 10849,
+      "profit": 6534
+    },
+    {
+      "date": "2024-06-18",
+      "revenue": 13826,
+      "profit": 8276
+    },
+    {
+      "date": "2024-06-19",
+      "revenue": 6225,
+      "profit": 3765
+    },
+    {
+      "date": "2024-06-20",
+      "revenue": 9850,
+      "profit": 6035
+    },
+    {
+      "date": "2024-06-21",
+      "revenue": 9768,
+      "profit": 5623
+    },
+    {
+      "date": "2024-06-22",
+      "revenue": 15197,
+      "profit": 9062
+    },
+    {
+      "date": "2024-06-23",
+      "revenue": 11053,
+      "profit": 6523
+    },
+    {
+      "date": "2024-06-24",
+      "revenue": 5686,
+      "profit": 3481
+    },
+    {
+      "date": "2024-06-25",
+      "revenue": 11451,
+      "profit": 7016
+    },
+    {
+      "date": "2024-06-26",
+      "revenue": 12572,
+      "profit": 7622
+    },
+    {
+      "date": "2024-06-27",
+      "revenue": 6672,
+      "profit": 3987
+    },
+    {
+      "date": "2024-06-28",
+      "revenue": 8018,
+      "profit": 4803
+    },
+    {
+      "date": "2024-06-29",
+      "revenue": 4807,
+      "profit": 2887
+    },
+    {
+      "date": "2024-06-30",
+      "revenue": 11891,
+      "profit": 7051
+    },
+    {
+      "date": "2024-07-01",
+      "revenue": 6415,
+      "profit": 3865
+    },
+    {
+      "date": "2024-07-02",
+      "revenue": 7739,
+      "profit": 4539
+    },
+    {
+      "date": "2024-07-03",
+      "revenue": 12308,
+      "profit": 7423
+    },
+    {
+      "date": "2024-07-04",
+      "revenue": 5527,
+      "profit": 3442
+    },
+    {
+      "date": "2024-07-05",
+      "revenue": 17097,
+      "profit": 10357
+    },
+    {
+      "date": "2024-07-06",
+      "revenue": 10727,
+      "profit": 6427
+    },
+    {
+      "date": "2024-07-07",
+      "revenue": 9500,
+      "profit": 5845
+    },
+    {
+      "date": "2024-07-08",
+      "revenue": 9727,
+      "profit": 5802
+    },
+    {
+      "date": "2024-07-09",
+      "revenue": 9262,
+      "profit": 5542
+    },
+    {
+      "date": "2024-07-10",
+      "revenue": 8212,
+      "profit": 4922
+    },
+    {
+      "date": "2024-07-11",
+      "revenue": 9131,
+      "profit": 5401
+    },
+    {
+      "date": "2024-07-12",
+      "revenue": 9437,
+      "profit": 5587
+    },
+    {
+      "date": "2024-07-13",
+      "revenue": 9952,
+      "profit": 6002
+    },
+    {
+      "date": "2024-07-14",
+      "revenue": 10611,
+      "profit": 6366
+    },
+    {
+      "date": "2024-07-15",
+      "revenue": 12918,
+      "profit": 7638
+    },
+    {
+      "date": "2024-07-16",
+      "revenue": 6966,
+      "profit": 4266
+    },
+    {
+      "date": "2024-07-17",
+      "revenue": 6476,
+      "profit": 4006
+    },
+    {
+      "date": "2024-07-18",
+      "revenue": 8742,
+      "profit": 5402
+    },
+    {
+      "date": "2024-07-19",
+      "revenue": 10006,
+      "profit": 6051
+    },
+    {
+      "date": "2024-07-20",
+      "revenue": 8014,
+      "profit": 4819
+    },
+    {
+      "date": "2024-07-21",
+      "revenue": 13797,
+      "profit": 8207
+    },
+    {
+      "date": "2024-07-22",
+      "revenue": 9651,
+      "profit": 5671
+    },
+    {
+      "date": "2024-07-23",
+      "revenue": 8844,
+      "profit": 5359
+    },
+    {
+      "date": "2024-07-24",
+      "revenue": 9226,
+      "profit": 5516
+    },
+    {
+      "date": "2024-07-25",
+      "revenue": 5349,
+      "profit": 3204
+    },
+    {
+      "date": "2024-07-26",
+      "revenue": 8425,
+      "profit": 5065
+    },
+    {
+      "date": "2024-07-27",
+      "revenue": 9511,
+      "profit": 5716
+    },
+    {
+      "date": "2024-07-28",
+      "revenue": 9123,
+      "profit": 5553
+    },
+    {
+      "date": "2024-07-29",
+      "revenue": 9160,
+      "profit": 5690
+    },
+    {
+      "date": "2024-07-30",
+      "revenue": 7687,
+      "profit": 4672
+    },
+    {
+      "date": "2024-07-31",
+      "revenue": 8883,
+      "profit": 5383
+    },
+    {
+      "date": "2024-08-01",
+      "revenue": 11028,
+      "profit": 6753
+    },
+    {
+      "date": "2024-08-02",
+      "revenue": 5036,
+      "profit": 3076
+    },
+    {
+      "date": "2024-08-03",
+      "revenue": 9211,
+      "profit": 5591
+    },
+    {
+      "date": "2024-08-04",
+      "revenue": 14878,
+      "profit": 8953
+    },
+    {
+      "date": "2024-08-05",
+      "revenue": 9412,
+      "profit": 5607
+    },
+    {
+      "date": "2024-08-06",
+      "revenue": 9285,
+      "profit": 5610
+    },
+    {
+      "date": "2024-08-07",
+      "revenue": 7464,
+      "profit": 4669
+    },
+    {
+      "date": "2024-08-08",
+      "revenue": 10945,
+      "profit": 6630
+    },
+    {
+      "date": "2024-08-09",
+      "revenue": 10091,
+      "profit": 6036
+    },
+    {
+      "date": "2024-08-10",
+      "revenue": 8559,
+      "profit": 5169
+    },
+    {
+      "date": "2024-08-11",
+      "revenue": 13950,
+      "profit": 8465
+    },
+    {
+      "date": "2024-08-12",
+      "revenue": 10077,
+      "profit": 6177
+    },
+    {
+      "date": "2024-08-13",
+      "revenue": 10247,
+      "profit": 6427
+    },
+    {
+      "date": "2024-08-14",
+      "revenue": 9891,
+      "profit": 6086
+    },
+    {
+      "date": "2024-08-15",
+      "revenue": 8802,
+      "profit": 5227
+    },
+    {
+      "date": "2024-08-16",
+      "revenue": 8689,
+      "profit": 5219
+    },
+    {
+      "date": "2024-08-17",
+      "revenue": 7647,
+      "profit": 4492
+    },
+    {
+      "date": "2024-08-18",
+      "revenue": 8303,
+      "profit": 4953
+    },
+    {
+      "date": "2024-08-19",
+      "revenue": 10614,
+      "profit": 6429
+    },
+    {
+      "date": "2024-08-20",
+      "revenue": 8321,
+      "profit": 5121
+    },
+    {
+      "date": "2024-08-21",
+      "revenue": 5346,
+      "profit": 3316
+    },
+    {
+      "date": "2024-08-22",
+      "revenue": 5247,
+      "profit": 3257
+    },
+    {
+      "date": "2024-08-23",
+      "revenue": 8112,
+      "profit": 5097
+    },
+    {
+      "date": "2024-08-24",
+      "revenue": 7318,
+      "profit": 4398
+    },
+    {
+      "date": "2024-08-25",
+      "revenue": 14215,
+      "profit": 8695
+    },
+    {
+      "date": "2024-08-26",
+      "revenue": 8738,
+      "profit": 5453
+    },
+    {
+      "date": "2024-08-27",
+      "revenue": 13033,
+      "profit": 7883
+    },
+    {
+      "date": "2024-08-28",
+      "revenue": 11163,
+      "profit": 6588
+    },
+    {
+      "date": "2024-08-29",
+      "revenue": 7324,
+      "profit": 4409
+    },
+    {
+      "date": "2024-08-30",
+      "revenue": 5530,
+      "profit": 3425
+    },
+    {
+      "date": "2024-08-31",
+      "revenue": 9493,
+      "profit": 5948
+    },
+    {
+      "date": "2024-09-01",
+      "revenue": 6661,
+      "profit": 4081
+    },
+    {
+      "date": "2024-09-02",
+      "revenue": 15001,
+      "profit": 9211
+    },
+    {
+      "date": "2024-09-03",
+      "revenue": 4321,
+      "profit": 2676
+    },
+    {
+      "date": "2024-09-04",
+      "revenue": 7337,
+      "profit": 4542
+    },
+    {
+      "date": "2024-09-05",
+      "revenue": 11371,
+      "profit": 6856
+    },
+    {
+      "date": "2024-09-06",
+      "revenue": 10773,
+      "profit": 6468
+    },
+    {
+      "date": "2024-09-07",
+      "revenue": 13704,
+      "profit": 8229
+    },
+    {
+      "date": "2024-09-08",
+      "revenue": 7219,
+      "profit": 4244
+    },
+    {
+      "date": "2024-09-09",
+      "revenue": 10559,
+      "profit": 6649
+    },
+    {
+      "date": "2024-09-10",
+      "revenue": 8205,
+      "profit": 4990
+    },
+    {
+      "date": "2024-09-11",
+      "revenue": 11396,
+      "profit": 7276
+    },
+    {
+      "date": "2024-09-12",
+      "revenue": 12165,
+      "profit": 7255
+    },
+    {
+      "date": "2024-09-13",
+      "revenue": 11596,
+      "profit": 6686
+    },
+    {
+      "date": "2024-09-14",
+      "revenue": 11783,
+      "profit": 6898
+    },
+    {
+      "date": "2024-09-15",
+      "revenue": 7712,
+      "profit": 4707
+    },
+    {
+      "date": "2024-09-16",
+      "revenue": 10861,
+      "profit": 6561
+    },
+    {
+      "date": "2024-09-17",
+      "revenue": 7115,
+      "profit": 4375
+    },
+    {
+      "date": "2024-09-18",
+      "revenue": 13092,
+      "profit": 7727
+    },
+    {
+      "date": "2024-09-19",
+      "revenue": 9869,
+      "profit": 5909
+    },
+    {
+      "date": "2024-09-20",
+      "revenue": 7265,
+      "profit": 4440
+    },
+    {
+      "date": "2024-09-21",
+      "revenue": 10744,
+      "profit": 6794
+    },
+    {
+      "date": "2024-09-22",
+      "revenue": 9418,
+      "profit": 5838
+    },
+    {
+      "date": "2024-09-23",
+      "revenue": 8654,
+      "profit": 5179
+    },
+    {
+      "date": "2024-09-24",
+      "revenue": 14805,
+      "profit": 8705
+    },
+    {
+      "date": "2024-09-25",
+      "revenue": 14250,
+      "profit": 8650
+    },
+    {
+      "date": "2024-09-26",
+      "revenue": 12657,
+      "profit": 7612
+    },
+    {
+      "date": "2024-09-27",
+      "revenue": 10722,
+      "profit": 6512
+    },
+    {
+      "date": "2024-09-28",
+      "revenue": 5886,
+      "profit": 3631
+    },
+    {
+      "date": "2024-09-29",
+      "revenue": 4862,
+      "profit": 2992
+    },
+    {
+      "date": "2024-09-30",
+      "revenue": 14629,
+      "profit": 9009
+    },
+    {
+      "date": "2024-10-01",
+      "revenue": 7001,
+      "profit": 4401
+    },
+    {
+      "date": "2024-10-02",
+      "revenue": 10008,
+      "profit": 6103
+    },
+    {
+      "date": "2024-10-03",
+      "revenue": 8111,
+      "profit": 4861
+    },
+    {
+      "date": "2024-10-04",
+      "revenue": 4380,
+      "profit": 2625
+    },
+    {
+      "date": "2024-10-05",
+      "revenue": 9248,
+      "profit": 5478
+    },
+    {
+      "date": "2024-10-06",
+      "revenue": 5498,
+      "profit": 3328
+    },
+    {
+      "date": "2024-10-07",
+      "revenue": 12733,
+      "profit": 7568
+    },
+    {
+      "date": "2024-10-08",
+      "revenue": 10915,
+      "profit": 6680
+    },
+    {
+      "date": "2024-10-09",
+      "revenue": 9422,
+      "profit": 5402
+    },
+    {
+      "date": "2024-10-10",
+      "revenue": 7001,
+      "profit": 4171
+    },
+    {
+      "date": "2024-10-11",
+      "revenue": 7747,
+      "profit": 4707
+    },
+    {
+      "date": "2024-10-12",
+      "revenue": 12710,
+      "profit": 7690
+    },
+    {
+      "date": "2024-10-13",
+      "revenue": 4867,
+      "profit": 3017
+    },
+    {
+      "date": "2024-10-14",
+      "revenue": 9723,
+      "profit": 5833
+    },
+    {
+      "date": "2024-10-15",
+      "revenue": 3735,
+      "profit": 2390
+    },
+    {
+      "date": "2024-10-16",
+      "revenue": 13502,
+      "profit": 7977
+    },
+    {
+      "date": "2024-10-17",
+      "revenue": 12709,
+      "profit": 7649
+    },
+    {
+      "date": "2024-10-18",
+      "revenue": 13914,
+      "profit": 8409
+    },
+    {
+      "date": "2024-10-19",
+      "revenue": 12865,
+      "profit": 7840
+    },
+    {
+      "date": "2024-10-20",
+      "revenue": 8220,
+      "profit": 4910
+    },
+    {
+      "date": "2024-10-21",
+      "revenue": 10839,
+      "profit": 6554
+    },
+    {
+      "date": "2024-10-22",
+      "revenue": 12680,
+      "profit": 7395
+    },
+    {
+      "date": "2024-10-23",
+      "revenue": 9997,
+      "profit": 6087
+    },
+    {
+      "date": "2024-10-24",
+      "revenue": 7932,
+      "profit": 4807
+    },
+    {
+      "date": "2024-10-25",
+      "revenue": 7366,
+      "profit": 4621
+    },
+    {
+      "date": "2024-10-26",
+      "revenue": 12899,
+      "profit": 7609
+    },
+    {
+      "date": "2024-10-27",
+      "revenue": 6023,
+      "profit": 3618
+    },
+    {
+      "date": "2024-10-28",
+      "revenue": 6384,
+      "profit": 3974
+    },
+    {
+      "date": "2024-10-29",
+      "revenue": 6230,
+      "profit": 3805
+    },
+    {
+      "date": "2024-10-30",
+      "revenue": 7677,
+      "profit": 4587
+    },
+    {
+      "date": "2024-10-31",
+      "revenue": 6674,
+      "profit": 4134
+    },
+    {
+      "date": "2024-11-01",
+      "revenue": 4570,
+      "profit": 2730
+    },
+    {
+      "date": "2024-11-02",
+      "revenue": 6577,
+      "profit": 3997
+    },
+    {
+      "date": "2024-11-03",
+      "revenue": 7789,
+      "profit": 4789
+    },
+    {
+      "date": "2024-11-04",
+      "revenue": 3251,
+      "profit": 1976
+    },
+    {
+      "date": "2024-11-05",
+      "revenue": 12476,
+      "profit": 7476
+    },
+    {
+      "date": "2024-11-06",
+      "revenue": 8202,
+      "profit": 5092
+    },
+    {
+      "date": "2024-11-07",
+      "revenue": 8707,
+      "profit": 5252
+    },
+    {
+      "date": "2024-11-08",
+      "revenue": 13450,
+      "profit": 8160
+    },
+    {
+      "date": "2024-11-09",
+      "revenue": 4045,
+      "profit": 2490
+    },
+    {
+      "date": "2024-11-10",
+      "revenue": 8081,
+      "profit": 4921
+    },
+    {
+      "date": "2024-11-11",
+      "revenue": 11600,
+      "profit": 7045
+    },
+    {
+      "date": "2024-11-12",
+      "revenue": 7028,
+      "profit": 4313
+    },
+    {
+      "date": "2024-11-13",
+      "revenue": 7971,
+      "profit": 4831
+    },
+    {
+      "date": "2024-11-14",
+      "revenue": 7465,
+      "profit": 4485
+    },
+    {
+      "date": "2024-11-15",
+      "revenue": 7257,
+      "profit": 4337
+    },
+    {
+      "date": "2024-11-16",
+      "revenue": 8457,
+      "profit": 5012
+    },
+    {
+      "date": "2024-11-17",
+      "revenue": 11539,
+      "profit": 7149
+    },
+    {
+      "date": "2024-11-18",
+      "revenue": 6420,
+      "profit": 3925
+    },
+    {
+      "date": "2024-11-19",
+      "revenue": 10628,
+      "profit": 6368
+    },
+    {
+      "date": "2024-11-20",
+      "revenue": 9940,
+      "profit": 5990
+    },
+    {
+      "date": "2024-11-21",
+      "revenue": 9991,
+      "profit": 6076
+    },
+    {
+      "date": "2024-11-22",
+      "revenue": 10478,
+      "profit": 6313
+    },
+    {
+      "date": "2024-11-23",
+      "revenue": 8755,
+      "profit": 5430
+    },
+    {
+      "date": "2024-11-24",
+      "revenue": 8678,
+      "profit": 5328
+    },
+    {
+      "date": "2024-11-25",
+      "revenue": 5980,
+      "profit": 3540
+    },
+    {
+      "date": "2024-11-26",
+      "revenue": 6526,
+      "profit": 3871
+    },
+    {
+      "date": "2024-11-27",
+      "revenue": 11792,
+      "profit": 7067
+    },
+    {
+      "date": "2024-11-28",
+      "revenue": 7030,
+      "profit": 4140
+    },
+    {
+      "date": "2024-11-29",
+      "revenue": 8563,
+      "profit": 5348
+    },
+    {
+      "date": "2024-11-30",
+      "revenue": 8585,
+      "profit": 5085
+    },
+    {
+      "date": "2024-12-01",
+      "revenue": 10297,
+      "profit": 6342
+    },
+    {
+      "date": "2024-12-02",
+      "revenue": 8410,
+      "profit": 5020
+    },
+    {
+      "date": "2024-12-03",
+      "revenue": 9451,
+      "profit": 5646
+    },
+    {
+      "date": "2024-12-04",
+      "revenue": 13636,
+      "profit": 8111
+    },
+    {
+      "date": "2024-12-05",
+      "revenue": 7274,
+      "profit": 4569
+    },
+    {
+      "date": "2024-12-06",
+      "revenue": 9296,
+      "profit": 5601
+    },
+    {
+      "date": "2024-12-07",
+      "revenue": 9845,
+      "profit": 5950
+    },
+    {
+      "date": "2024-12-08",
+      "revenue": 11811,
+      "profit": 7201
+    },
+    {
+      "date": "2024-12-09",
+      "revenue": 9005,
+      "profit": 5505
+    },
+    {
+      "date": "2024-12-10",
+      "revenue": 14713,
+      "profit": 8833
+    },
+    {
+      "date": "2024-12-11",
+      "revenue": 9689,
+      "profit": 5874
+    },
+    {
+      "date": "2024-12-12",
+      "revenue": 9521,
+      "profit": 5786
+    },
+    {
+      "date": "2024-12-13",
+      "revenue": 8444,
+      "profit": 5104
+    },
+    {
+      "date": "2024-12-14",
+      "revenue": 13460,
+      "profit": 7930
+    },
+    {
+      "date": "2024-12-15",
+      "revenue": 5056,
+      "profit": 2941
+    },
+    {
+      "date": "2024-12-16",
+      "revenue": 11126,
+      "profit": 6811
+    },
+    {
+      "date": "2024-12-17",
+      "revenue": 7218,
+      "profit": 4418
+    },
+    {
+      "date": "2024-12-18",
+      "revenue": 8204,
+      "profit": 5084
+    },
+    {
+      "date": "2024-12-19",
+      "revenue": 11616,
+      "profit": 7016
+    },
+    {
+      "date": "2024-12-20",
+      "revenue": 8942,
+      "profit": 5382
+    },
+    {
+      "date": "2024-12-21",
+      "revenue": 14735,
+      "profit": 8725
+    },
+    {
+      "date": "2024-12-22",
+      "revenue": 10176,
+      "profit": 6221
+    },
+    {
+      "date": "2024-12-23",
+      "revenue": 3390,
+      "profit": 2010
+    },
+    {
+      "date": "2024-12-24",
+      "revenue": 8156,
+      "profit": 5006
+    },
+    {
+      "date": "2024-12-25",
+      "revenue": 9795,
+      "profit": 5895
+    },
+    {
+      "date": "2024-12-26",
+      "revenue": 9423,
+      "profit": 5698
+    },
+    {
+      "date": "2024-12-27",
+      "revenue": 6424,
+      "profit": 3834
+    },
+    {
+      "date": "2024-12-28",
+      "revenue": 7564,
+      "profit": 4564
+    },
+    {
+      "date": "2024-12-29",
+      "revenue": 3354,
+      "profit": 2139
+    },
+    {
+      "date": "2024-12-30",
+      "revenue": 5387,
+      "profit": 3242
+    }
+  ]
+}

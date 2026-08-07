@@ -1,0 +1,31 @@
+item_id,item_name,category,ingredient_cost,selling_price
+1,Margherita Pizza,Pizza,120,280
+2,Paneer Pizza,Pizza,150,320
+3,Chicken Pizza,Pizza,180,380
+4,BBQ Pizza,Pizza,170,360
+5,Veg Burger,Burger,60,149
+6,Chicken Burger,Burger,90,199
+7,Double Patty Burger,Burger,120,249
+8,Classic Fries,Sides,25,79
+9,Peri Peri Fries,Sides,30,99
+10,Onion Rings,Sides,20,69
+11,Coke,Beverage,15,60
+12,Pepsi,Beverage,15,60
+13,Mango Lassi,Beverage,30,89
+14,Cold Coffee,Beverage,40,110
+15,Fresh Lime Soda,Beverage,20,69
+16,Chocolate Lava Cake,Dessert,55,149
+17,Gulab Jamun,Dessert,25,79
+18,Ice Cream Sundae,Dessert,45,119
+19,Paneer Tikka,Starter,90,229
+20,Chicken Wings,Starter,110,269
+21,Veg Spring Rolls,Starter,50,129
+22,Garlic Bread,Sides,30,89
+23,Cheese Garlic Bread,Sides,40,109
+24,Pasta Arrabiata,Pasta,100,239
+25,White Sauce Pasta,Pasta,110,259
+26,Dal Tadka,Indian,50,159
+27,Paneer Butter Masala,Indian,100,259
+28,Butter Naan,Indian,20,49
+29,Jeera Rice,Indian,40,129
+30,Veg Thali,Indian,120,299

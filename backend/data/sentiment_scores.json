@@ -1,0 +1,242 @@
+[
+  {
+    "item_id": 1,
+    "item_name": "Margherita Pizza",
+    "sentiment_score": 0.736,
+    "avg_rating": 3.9,
+    "review_count": 49,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 2,
+    "item_name": "Paneer Pizza",
+    "sentiment_score": 0.716,
+    "avg_rating": 3.74,
+    "review_count": 31,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 3,
+    "item_name": "Chicken Pizza",
+    "sentiment_score": 0.737,
+    "avg_rating": 4.14,
+    "review_count": 50,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 4,
+    "item_name": "BBQ Pizza",
+    "sentiment_score": 0.788,
+    "avg_rating": 4.11,
+    "review_count": 45,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 5,
+    "item_name": "Veg Burger",
+    "sentiment_score": 0.746,
+    "avg_rating": 4.46,
+    "review_count": 26,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 6,
+    "item_name": "Chicken Burger",
+    "sentiment_score": 0.696,
+    "avg_rating": 4.07,
+    "review_count": 30,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 7,
+    "item_name": "Double Patty Burger",
+    "sentiment_score": 0.743,
+    "avg_rating": 3.92,
+    "review_count": 48,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 8,
+    "item_name": "Classic Fries",
+    "sentiment_score": 0.735,
+    "avg_rating": 3.92,
+    "review_count": 48,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 9,
+    "item_name": "Peri Peri Fries",
+    "sentiment_score": 0.697,
+    "avg_rating": 3.82,
+    "review_count": 50,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 10,
+    "item_name": "Onion Rings",
+    "sentiment_score": 0.812,
+    "avg_rating": 4.08,
+    "review_count": 26,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 11,
+    "item_name": "Coke",
+    "sentiment_score": 0.727,
+    "avg_rating": 4.13,
+    "review_count": 47,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 12,
+    "item_name": "Pepsi",
+    "sentiment_score": 0.734,
+    "avg_rating": 3.84,
+    "review_count": 37,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 13,
+    "item_name": "Mango Lassi",
+    "sentiment_score": 0.675,
+    "avg_rating": 3.91,
+    "review_count": 34,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 14,
+    "item_name": "Cold Coffee",
+    "sentiment_score": 0.713,
+    "avg_rating": 3.85,
+    "review_count": 26,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 15,
+    "item_name": "Fresh Lime Soda",
+    "sentiment_score": 0.745,
+    "avg_rating": 3.93,
+    "review_count": 46,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 16,
+    "item_name": "Chocolate Lava Cake",
+    "sentiment_score": 0.708,
+    "avg_rating": 3.97,
+    "review_count": 34,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 17,
+    "item_name": "Gulab Jamun",
+    "sentiment_score": 0.722,
+    "avg_rating": 3.95,
+    "review_count": 44,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 18,
+    "item_name": "Ice Cream Sundae",
+    "sentiment_score": 0.74,
+    "avg_rating": 4.05,
+    "review_count": 44,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 19,
+    "item_name": "Paneer Tikka",
+    "sentiment_score": 0.628,
+    "avg_rating": 3.84,
+    "review_count": 25,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 20,
+    "item_name": "Chicken Wings",
+    "sentiment_score": 0.697,
+    "avg_rating": 4.1,
+    "review_count": 40,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 21,
+    "item_name": "Veg Spring Rolls",
+    "sentiment_score": 0.762,
+    "avg_rating": 4.1,
+    "review_count": 40,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 22,
+    "item_name": "Garlic Bread",
+    "sentiment_score": 0.752,
+    "avg_rating": 4.06,
+    "review_count": 36,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 23,
+    "item_name": "Cheese Garlic Bread",
+    "sentiment_score": 0.714,
+    "avg_rating": 3.73,
+    "review_count": 49,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 24,
+    "item_name": "Pasta Arrabiata",
+    "sentiment_score": 0.751,
+    "avg_rating": 4.04,
+    "review_count": 26,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 25,
+    "item_name": "White Sauce Pasta",
+    "sentiment_score": 0.678,
+    "avg_rating": 3.85,
+    "review_count": 48,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 26,
+    "item_name": "Dal Tadka",
+    "sentiment_score": 0.735,
+    "avg_rating": 4.02,
+    "review_count": 48,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 27,
+    "item_name": "Paneer Butter Masala",
+    "sentiment_score": 0.785,
+    "avg_rating": 3.93,
+    "review_count": 46,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 28,
+    "item_name": "Butter Naan",
+    "sentiment_score": 0.765,
+    "avg_rating": 4.17,
+    "review_count": 29,
+    "sentiment_label": "Positive"
+  },
+  {
+    "item_id": 29,
+    "item_name": "Jeera Rice",
+    "sentiment_score": 0.689,
+    "avg_rating": 3.68,
+    "review_count": 44,
+    "sentiment_label": "Neutral"
+  },
+  {
+    "item_id": 30,
+    "item_name": "Veg Thali",
+    "sentiment_score": 0.704,
+    "avg_rating": 3.81,
+    "review_count": 27,
+    "sentiment_label": "Positive"
+  }
+]

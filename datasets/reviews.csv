@@ -1,0 +1,1174 @@
+item_id,item_name,rating,review_text,review_date
+1,Margherita Pizza,3,Acceptable quality.,2024-06-29
+1,Margherita Pizza,4,Perfectly cooked.,2024-11-22
+1,Margherita Pizza,5,Perfectly cooked.,2024-10-19
+1,Margherita Pizza,5,Best in town!,2024-08-14
+1,Margherita Pizza,3,It was okay.,2024-07-30
+1,Margherita Pizza,5,Highly recommended!,2024-11-22
+1,Margherita Pizza,5,Best in town!,2024-01-31
+1,Margherita Pizza,5,Highly recommended!,2024-10-14
+1,Margherita Pizza,1,Needs improvement.,2024-11-09
+1,Margherita Pizza,5,Great value for money.,2024-07-23
+1,Margherita Pizza,4,Will order again!,2024-01-27
+1,Margherita Pizza,5,Perfectly cooked.,2024-04-18
+1,Margherita Pizza,4,Amazing flavour profile.,2024-02-14
+1,Margherita Pizza,5,Amazing flavour profile.,2024-04-07
+1,Margherita Pizza,4,Will order again!,2024-09-21
+1,Margherita Pizza,5,Amazing flavour profile.,2024-02-12
+1,Margherita Pizza,4,Best in town!,2024-06-13
+1,Margherita Pizza,1,Would not order again.,2024-11-14
+1,Margherita Pizza,4,Superb taste and quality.,2024-11-22
+1,Margherita Pizza,5,Perfectly cooked.,2024-01-06
+1,Margherita Pizza,4,My favourite item on the menu.,2024-09-17
+1,Margherita Pizza,2,Very bland taste.,2024-12-16
+1,Margherita Pizza,2,Mediocre at best.,2024-03-09
+1,Margherita Pizza,4,Superb taste and quality.,2024-06-19
+1,Margherita Pizza,4,My favourite item on the menu.,2024-03-23
+1,Margherita Pizza,2,Mediocre at best.,2024-03-23
+1,Margherita Pizza,5,Will order again!,2024-06-07
+1,Margherita Pizza,3,Acceptable quality.,2024-03-04
+1,Margherita Pizza,5,Great value for money.,2024-05-17
+1,Margherita Pizza,5,My favourite item on the menu.,2024-06-28
+1,Margherita Pizza,2,Too spicy for me.,2024-10-30
+1,Margherita Pizza,5,Perfectly cooked.,2024-04-14
+1,Margherita Pizza,5,Delicious and fresh.,2024-05-31
+1,Margherita Pizza,4,Best in town!,2024-05-04
+1,Margherita Pizza,4,Perfectly cooked.,2024-06-15
+1,Margherita Pizza,4,Absolutely loved it!,2024-02-15
+1,Margherita Pizza,2,Disappointed with quality.,2024-03-12
+1,Margherita Pizza,2,Needs improvement.,2024-12-17
+1,Margherita Pizza,5,Superb taste and quality.,2024-06-01
+1,Margherita Pizza,4,Best in town!,2024-02-10
+1,Margherita Pizza,2,Not worth the price.,2024-07-02
+1,Margherita Pizza,5,Best in town!,2024-01-29
+1,Margherita Pizza,4,Superb taste and quality.,2024-11-12
+1,Margherita Pizza,5,Absolutely loved it!,2024-10-16
+1,Margherita Pizza,5,Will order again!,2024-03-18
+1,Margherita Pizza,5,Will order again!,2024-06-07
+1,Margherita Pizza,5,Highly recommended!,2024-08-06
+1,Margherita Pizza,4,Amazing flavour profile.,2024-08-12
+1,Margherita Pizza,1,Mediocre at best.,2024-09-28
+2,Paneer Pizza,5,Will order again!,2024-10-09
+2,Paneer Pizza,3,Nothing special but fine.,2024-08-17
+2,Paneer Pizza,4,Absolutely loved it!,2024-12-07
+2,Paneer Pizza,1,Portion size too small.,2024-09-06
+2,Paneer Pizza,3,Average experience.,2024-10-24
+2,Paneer Pizza,5,Will order again!,2024-07-06
+2,Paneer Pizza,5,Amazing flavour profile.,2024-06-28
+2,Paneer Pizza,4,Delicious and fresh.,2024-03-13
+2,Paneer Pizza,2,Took forever to arrive.,2024-06-19
+2,Paneer Pizza,5,Absolutely loved it!,2024-03-01
+2,Paneer Pizza,3,Decent but not great.,2024-05-09
+2,Paneer Pizza,5,Best in town!,2024-08-09
+2,Paneer Pizza,5,My favourite item on the menu.,2024-08-07
+2,Paneer Pizza,4,Highly recommended!,2024-02-01
+2,Paneer Pizza,4,Perfectly cooked.,2024-08-10
+2,Paneer Pizza,4,Absolutely loved it!,2024-04-17
+2,Paneer Pizza,5,Great value for money.,2024-09-20
+2,Paneer Pizza,3,It was okay.,2024-02-07
+2,Paneer Pizza,5,Great value for money.,2024-06-18
+2,Paneer Pizza,5,Highly recommended!,2024-04-02
+2,Paneer Pizza,1,Took forever to arrive.,2024-07-10
+2,Paneer Pizza,4,Best in town!,2024-03-24
+2,Paneer Pizza,2,Cold when delivered.,2024-06-15
+2,Paneer Pizza,5,Perfectly cooked.,2024-06-11
+2,Paneer Pizza,1,Mediocre at best.,2024-11-01
+2,Paneer Pizza,4,Perfectly cooked.,2024-01-08
+2,Paneer Pizza,4,Superb taste and quality.,2024-04-16
+2,Paneer Pizza,5,Absolutely loved it!,2024-08-24
+2,Paneer Pizza,3,Acceptable quality.,2024-09-14
+2,Paneer Pizza,4,Amazing flavour profile.,2024-10-22
+2,Paneer Pizza,3,Acceptable quality.,2024-03-17
+3,Chicken Pizza,5,Superb taste and quality.,2024-11-20
+3,Chicken Pizza,5,My favourite item on the menu.,2024-07-17
+3,Chicken Pizza,4,Superb taste and quality.,2024-01-08
+3,Chicken Pizza,2,Mediocre at best.,2024-11-19
+3,Chicken Pizza,5,Will order again!,2024-09-28
+3,Chicken Pizza,4,Great value for money.,2024-04-10
+3,Chicken Pizza,1,Disappointed with quality.,2024-12-04
+3,Chicken Pizza,3,Nothing special but fine.,2024-02-22
+3,Chicken Pizza,5,Delicious and fresh.,2024-08-09
+3,Chicken Pizza,5,Best in town!,2024-11-30
+3,Chicken Pizza,4,Highly recommended!,2024-11-22
+3,Chicken Pizza,3,Average experience.,2024-12-27
+3,Chicken Pizza,3,It was okay.,2024-01-24
+3,Chicken Pizza,5,Perfectly cooked.,2024-01-28
+3,Chicken Pizza,3,Acceptable quality.,2024-05-30
+3,Chicken Pizza,5,Absolutely loved it!,2024-08-14
+3,Chicken Pizza,4,Best in town!,2024-11-04
+3,Chicken Pizza,5,Highly recommended!,2024-10-14
+3,Chicken Pizza,4,Delicious and fresh.,2024-01-25
+3,Chicken Pizza,5,Superb taste and quality.,2024-07-08
+3,Chicken Pizza,4,Perfectly cooked.,2024-11-01
+3,Chicken Pizza,1,Took forever to arrive.,2024-05-15
+3,Chicken Pizza,3,Average experience.,2024-10-11
+3,Chicken Pizza,5,Superb taste and quality.,2024-05-24
+3,Chicken Pizza,5,Great value for money.,2024-02-23
+3,Chicken Pizza,5,Highly recommended!,2024-02-23
+3,Chicken Pizza,4,Superb taste and quality.,2024-09-22
+3,Chicken Pizza,4,Amazing flavour profile.,2024-06-27
+3,Chicken Pizza,5,Delicious and fresh.,2024-06-14
+3,Chicken Pizza,5,My favourite item on the menu.,2024-11-08
+3,Chicken Pizza,4,Will order again!,2024-03-09
+3,Chicken Pizza,4,Best in town!,2024-08-21
+3,Chicken Pizza,5,Amazing flavour profile.,2024-01-18
+3,Chicken Pizza,5,My favourite item on the menu.,2024-10-10
+3,Chicken Pizza,4,Absolutely loved it!,2024-06-06
+3,Chicken Pizza,5,My favourite item on the menu.,2024-12-19
+3,Chicken Pizza,3,It was okay.,2024-11-15
+3,Chicken Pizza,5,Amazing flavour profile.,2024-06-07
+3,Chicken Pizza,4,Amazing flavour profile.,2024-02-21
+3,Chicken Pizza,4,Perfectly cooked.,2024-12-01
+3,Chicken Pizza,5,Amazing flavour profile.,2024-04-05
+3,Chicken Pizza,5,Superb taste and quality.,2024-06-03
+3,Chicken Pizza,3,Nothing special but fine.,2024-09-08
+3,Chicken Pizza,5,Highly recommended!,2024-05-22
+3,Chicken Pizza,2,Took forever to arrive.,2024-05-03
+3,Chicken Pizza,5,Great value for money.,2024-07-27
+3,Chicken Pizza,5,Highly recommended!,2024-10-11
+3,Chicken Pizza,4,My favourite item on the menu.,2024-04-15
+3,Chicken Pizza,5,Delicious and fresh.,2024-07-12
+3,Chicken Pizza,4,My favourite item on the menu.,2024-02-04
+4,BBQ Pizza,5,Delicious and fresh.,2024-02-18
+4,BBQ Pizza,5,Superb taste and quality.,2024-07-07
+4,BBQ Pizza,4,Perfectly cooked.,2024-03-11
+4,BBQ Pizza,4,Highly recommended!,2024-03-01
+4,BBQ Pizza,4,Highly recommended!,2024-06-03
+4,BBQ Pizza,4,Will order again!,2024-06-10
+4,BBQ Pizza,4,Best in town!,2024-05-19
+4,BBQ Pizza,5,Best in town!,2024-03-29
+4,BBQ Pizza,4,Absolutely loved it!,2024-03-03
+4,BBQ Pizza,5,Absolutely loved it!,2024-03-25
+4,BBQ Pizza,5,Superb taste and quality.,2024-09-24
+4,BBQ Pizza,3,It was okay.,2024-05-17
+4,BBQ Pizza,4,Delicious and fresh.,2024-05-18
+4,BBQ Pizza,2,Very bland taste.,2024-02-15
+4,BBQ Pizza,5,Absolutely loved it!,2024-02-11
+4,BBQ Pizza,5,Great value for money.,2024-08-27
+4,BBQ Pizza,4,Superb taste and quality.,2024-02-17
+4,BBQ Pizza,5,Highly recommended!,2024-10-18
+4,BBQ Pizza,4,Amazing flavour profile.,2024-05-20
+4,BBQ Pizza,5,Best in town!,2024-09-13
+4,BBQ Pizza,2,Very bland taste.,2024-03-29
+4,BBQ Pizza,4,Superb taste and quality.,2024-03-19
+4,BBQ Pizza,4,Highly recommended!,2024-01-05
+4,BBQ Pizza,4,Absolutely loved it!,2024-09-12
+4,BBQ Pizza,1,Disappointed with quality.,2024-08-24
+4,BBQ Pizza,4,Perfectly cooked.,2024-08-17
+4,BBQ Pizza,4,Best in town!,2024-07-28
+4,BBQ Pizza,5,Will order again!,2024-06-17
+4,BBQ Pizza,4,Great value for money.,2024-12-13
+4,BBQ Pizza,4,Will order again!,2024-07-16
+4,BBQ Pizza,5,Delicious and fresh.,2024-11-18
+4,BBQ Pizza,4,Great value for money.,2024-07-23
+4,BBQ Pizza,4,Amazing flavour profile.,2024-11-16
+4,BBQ Pizza,3,It was okay.,2024-09-04
+4,BBQ Pizza,5,Will order again!,2024-10-19
+4,BBQ Pizza,4,Will order again!,2024-04-30
+4,BBQ Pizza,5,Superb taste and quality.,2024-11-27
+4,BBQ Pizza,4,Absolutely loved it!,2024-09-17
+4,BBQ Pizza,5,Best in town!,2024-04-16
+4,BBQ Pizza,5,Great value for money.,2024-05-21
+4,BBQ Pizza,4,Amazing flavour profile.,2024-08-13
+4,BBQ Pizza,5,Absolutely loved it!,2024-10-08
+4,BBQ Pizza,3,It was okay.,2024-12-18
+4,BBQ Pizza,3,Acceptable quality.,2024-06-13
+4,BBQ Pizza,4,Amazing flavour profile.,2024-09-13
+5,Veg Burger,5,Superb taste and quality.,2024-06-04
+5,Veg Burger,4,Will order again!,2024-08-18
+5,Veg Burger,4,My favourite item on the menu.,2024-12-20
+5,Veg Burger,3,Nothing special but fine.,2024-10-09
+5,Veg Burger,5,Great value for money.,2024-11-12
+5,Veg Burger,5,Delicious and fresh.,2024-12-16
+5,Veg Burger,5,Great value for money.,2024-08-22
+5,Veg Burger,4,Great value for money.,2024-05-26
+5,Veg Burger,4,Delicious and fresh.,2024-06-26
+5,Veg Burger,3,Nothing special but fine.,2024-11-20
+5,Veg Burger,5,My favourite item on the menu.,2024-11-22
+5,Veg Burger,1,Mediocre at best.,2024-01-11
+5,Veg Burger,5,Will order again!,2024-05-07
+5,Veg Burger,5,Will order again!,2024-01-06
+5,Veg Burger,5,Absolutely loved it!,2024-01-08
+5,Veg Burger,5,Will order again!,2024-10-31
+5,Veg Burger,4,Absolutely loved it!,2024-08-03
+5,Veg Burger,5,Superb taste and quality.,2024-03-12
+5,Veg Burger,5,My favourite item on the menu.,2024-06-09
+5,Veg Burger,5,Best in town!,2024-01-03
+5,Veg Burger,5,Will order again!,2024-04-02
+5,Veg Burger,5,Delicious and fresh.,2024-03-06
+5,Veg Burger,4,Delicious and fresh.,2024-07-23
+5,Veg Burger,5,Best in town!,2024-06-12
+5,Veg Burger,5,Best in town!,2024-03-30
+5,Veg Burger,5,Will order again!,2024-04-26
+6,Chicken Burger,4,Best in town!,2024-06-05
+6,Chicken Burger,4,Great value for money.,2024-02-06
+6,Chicken Burger,5,My favourite item on the menu.,2024-01-30
+6,Chicken Burger,4,Superb taste and quality.,2024-09-25
+6,Chicken Burger,5,Delicious and fresh.,2024-05-10
+6,Chicken Burger,5,Amazing flavour profile.,2024-11-27
+6,Chicken Burger,4,Superb taste and quality.,2024-12-08
+6,Chicken Burger,3,Decent but not great.,2024-04-19
+6,Chicken Burger,5,Best in town!,2024-03-05
+6,Chicken Burger,3,Average experience.,2024-08-05
+6,Chicken Burger,5,My favourite item on the menu.,2024-03-02
+6,Chicken Burger,5,Amazing flavour profile.,2024-08-15
+6,Chicken Burger,2,Cold when delivered.,2024-12-28
+6,Chicken Burger,2,Cold when delivered.,2024-07-23
+6,Chicken Burger,3,It was okay.,2024-05-02
+6,Chicken Burger,5,Highly recommended!,2024-12-20
+6,Chicken Burger,4,Will order again!,2024-02-11
+6,Chicken Burger,5,Perfectly cooked.,2024-12-04
+6,Chicken Burger,4,Great value for money.,2024-05-11
+6,Chicken Burger,4,Will order again!,2024-09-01
+6,Chicken Burger,1,Not worth the price.,2024-05-15
+6,Chicken Burger,5,Amazing flavour profile.,2024-12-14
+6,Chicken Burger,5,Highly recommended!,2024-05-14
+6,Chicken Burger,5,Will order again!,2024-03-30
+6,Chicken Burger,5,Amazing flavour profile.,2024-12-15
+6,Chicken Burger,5,Best in town!,2024-01-17
+6,Chicken Burger,3,Average experience.,2024-09-20
+6,Chicken Burger,5,Perfectly cooked.,2024-11-27
+6,Chicken Burger,2,Would not order again.,2024-08-12
+6,Chicken Burger,5,Best in town!,2024-03-15
+7,Double Patty Burger,2,Not worth the price.,2024-07-23
+7,Double Patty Burger,5,Superb taste and quality.,2024-05-06
+7,Double Patty Burger,1,Portion size too small.,2024-09-06
+7,Double Patty Burger,3,Nothing special but fine.,2024-12-06
+7,Double Patty Burger,4,Perfectly cooked.,2024-09-16
+7,Double Patty Burger,4,Superb taste and quality.,2024-08-14
+7,Double Patty Burger,5,Delicious and fresh.,2024-06-11
+7,Double Patty Burger,4,Best in town!,2024-04-25
+7,Double Patty Burger,3,Decent but not great.,2024-09-13
+7,Double Patty Burger,3,Acceptable quality.,2024-01-20
+7,Double Patty Burger,3,Acceptable quality.,2024-10-30
+7,Double Patty Burger,5,Great value for money.,2024-12-11
+7,Double Patty Burger,2,Mediocre at best.,2024-10-31
+7,Double Patty Burger,5,Highly recommended!,2024-07-13
+7,Double Patty Burger,5,Amazing flavour profile.,2024-03-27
+7,Double Patty Burger,4,Superb taste and quality.,2024-03-02
+7,Double Patty Burger,3,It was okay.,2024-08-24
+7,Double Patty Burger,5,My favourite item on the menu.,2024-03-20
+7,Double Patty Burger,4,Absolutely loved it!,2024-10-21
+7,Double Patty Burger,5,Perfectly cooked.,2024-03-22
+7,Double Patty Burger,3,Decent but not great.,2024-08-20
+7,Double Patty Burger,4,Delicious and fresh.,2024-08-18
+7,Double Patty Burger,5,Highly recommended!,2024-03-18
+7,Double Patty Burger,2,Portion size too small.,2024-12-20
+7,Double Patty Burger,5,Absolutely loved it!,2024-02-02
+7,Double Patty Burger,2,Took forever to arrive.,2024-11-22
+7,Double Patty Burger,4,My favourite item on the menu.,2024-08-20
+7,Double Patty Burger,4,Great value for money.,2024-09-02
+7,Double Patty Burger,3,It was okay.,2024-01-23
+7,Double Patty Burger,5,Highly recommended!,2024-06-04
+7,Double Patty Burger,5,Great value for money.,2024-12-20
+7,Double Patty Burger,5,Amazing flavour profile.,2024-09-17
+7,Double Patty Burger,4,Absolutely loved it!,2024-12-29
+7,Double Patty Burger,4,Delicious and fresh.,2024-12-24
+7,Double Patty Burger,4,Highly recommended!,2024-09-22
+7,Double Patty Burger,5,Superb taste and quality.,2024-01-27
+7,Double Patty Burger,3,Decent but not great.,2024-05-26
+7,Double Patty Burger,5,Amazing flavour profile.,2024-03-10
+7,Double Patty Burger,3,It was okay.,2024-01-05
+7,Double Patty Burger,4,Best in town!,2024-06-03
+7,Double Patty Burger,2,Cold when delivered.,2024-09-02
+7,Double Patty Burger,5,Delicious and fresh.,2024-06-12
+7,Double Patty Burger,5,Absolutely loved it!,2024-04-10
+7,Double Patty Burger,5,Best in town!,2024-01-29
+7,Double Patty Burger,5,Best in town!,2024-09-17
+7,Double Patty Burger,5,Absolutely loved it!,2024-04-07
+7,Double Patty Burger,5,Great value for money.,2024-04-15
+7,Double Patty Burger,2,Would not order again.,2024-08-13
+8,Classic Fries,3,Decent but not great.,2024-12-30
+8,Classic Fries,4,Absolutely loved it!,2024-05-18
+8,Classic Fries,4,Superb taste and quality.,2024-11-16
+8,Classic Fries,5,Superb taste and quality.,2024-02-25
+8,Classic Fries,5,Superb taste and quality.,2024-09-12
+8,Classic Fries,5,Amazing flavour profile.,2024-10-16
+8,Classic Fries,4,Will order again!,2024-12-21
+8,Classic Fries,3,Acceptable quality.,2024-03-09
+8,Classic Fries,5,Highly recommended!,2024-09-25
+8,Classic Fries,1,Needs improvement.,2024-03-14
+8,Classic Fries,5,Best in town!,2024-12-24
+8,Classic Fries,5,Superb taste and quality.,2024-07-21
+8,Classic Fries,3,Acceptable quality.,2024-02-18
+8,Classic Fries,5,My favourite item on the menu.,2024-04-01
+8,Classic Fries,1,Mediocre at best.,2024-08-23
+8,Classic Fries,4,Best in town!,2024-01-21
+8,Classic Fries,5,Superb taste and quality.,2024-02-02
+8,Classic Fries,5,Amazing flavour profile.,2024-02-04
+8,Classic Fries,5,Great value for money.,2024-10-06
+8,Classic Fries,4,Absolutely loved it!,2024-08-27
+8,Classic Fries,5,Amazing flavour profile.,2024-10-02
+8,Classic Fries,5,Great value for money.,2024-05-19
+8,Classic Fries,5,Amazing flavour profile.,2024-02-02
+8,Classic Fries,2,Took forever to arrive.,2024-02-11
+8,Classic Fries,1,Took forever to arrive.,2024-05-14
+8,Classic Fries,5,Highly recommended!,2024-03-30
+8,Classic Fries,4,Highly recommended!,2024-04-27
+8,Classic Fries,1,Very bland taste.,2024-09-15
+8,Classic Fries,5,Superb taste and quality.,2024-09-10
+8,Classic Fries,3,Acceptable quality.,2024-06-03
+8,Classic Fries,3,Decent but not great.,2024-01-09
+8,Classic Fries,3,Nothing special but fine.,2024-04-02
+8,Classic Fries,4,Perfectly cooked.,2024-03-22
+8,Classic Fries,2,Took forever to arrive.,2024-03-27
+8,Classic Fries,4,Will order again!,2024-05-03
+8,Classic Fries,2,Very bland taste.,2024-12-24
+8,Classic Fries,4,Great value for money.,2024-02-04
+8,Classic Fries,5,My favourite item on the menu.,2024-04-29
+8,Classic Fries,4,My favourite item on the menu.,2024-08-24
+8,Classic Fries,4,Perfectly cooked.,2024-10-25
+8,Classic Fries,4,Highly recommended!,2024-08-13
+8,Classic Fries,4,Amazing flavour profile.,2024-09-17
+8,Classic Fries,5,My favourite item on the menu.,2024-01-14
+8,Classic Fries,4,Great value for money.,2024-07-20
+8,Classic Fries,5,Perfectly cooked.,2024-11-22
+8,Classic Fries,5,Great value for money.,2024-02-01
+8,Classic Fries,5,Superb taste and quality.,2024-04-28
+8,Classic Fries,4,Superb taste and quality.,2024-08-11
+9,Peri Peri Fries,5,Superb taste and quality.,2024-09-07
+9,Peri Peri Fries,2,Too spicy for me.,2024-07-24
+9,Peri Peri Fries,5,Amazing flavour profile.,2024-03-05
+9,Peri Peri Fries,4,Highly recommended!,2024-09-02
+9,Peri Peri Fries,5,My favourite item on the menu.,2024-01-10
+9,Peri Peri Fries,4,Amazing flavour profile.,2024-01-02
+9,Peri Peri Fries,5,Superb taste and quality.,2024-02-02
+9,Peri Peri Fries,2,Not worth the price.,2024-01-12
+9,Peri Peri Fries,1,Portion size too small.,2024-10-03
+9,Peri Peri Fries,3,It was okay.,2024-09-22
+9,Peri Peri Fries,5,Will order again!,2024-07-28
+9,Peri Peri Fries,3,Average experience.,2024-02-06
+9,Peri Peri Fries,4,Highly recommended!,2024-12-13
+9,Peri Peri Fries,5,Best in town!,2024-04-03
+9,Peri Peri Fries,3,It was okay.,2024-09-20
+9,Peri Peri Fries,2,Would not order again.,2024-04-28
+9,Peri Peri Fries,5,Will order again!,2024-03-23
+9,Peri Peri Fries,4,Great value for money.,2024-11-28
+9,Peri Peri Fries,4,Perfectly cooked.,2024-05-15
+9,Peri Peri Fries,5,Perfectly cooked.,2024-05-25
+9,Peri Peri Fries,5,Highly recommended!,2024-03-23
+9,Peri Peri Fries,4,Highly recommended!,2024-12-29
+9,Peri Peri Fries,4,Will order again!,2024-05-28
+9,Peri Peri Fries,4,Highly recommended!,2024-12-12
+9,Peri Peri Fries,5,Highly recommended!,2024-02-08
+9,Peri Peri Fries,4,Absolutely loved it!,2024-07-27
+9,Peri Peri Fries,5,Superb taste and quality.,2024-07-17
+9,Peri Peri Fries,4,Amazing flavour profile.,2024-05-13
+9,Peri Peri Fries,2,Not worth the price.,2024-12-14
+9,Peri Peri Fries,5,Delicious and fresh.,2024-04-21
+9,Peri Peri Fries,4,Amazing flavour profile.,2024-09-29
+9,Peri Peri Fries,5,Best in town!,2024-08-19
+9,Peri Peri Fries,4,Superb taste and quality.,2024-03-08
+9,Peri Peri Fries,4,Amazing flavour profile.,2024-04-14
+9,Peri Peri Fries,5,Superb taste and quality.,2024-09-09
+9,Peri Peri Fries,4,Highly recommended!,2024-10-15
+9,Peri Peri Fries,1,Very bland taste.,2024-03-31
+9,Peri Peri Fries,4,Delicious and fresh.,2024-03-31
+9,Peri Peri Fries,5,Will order again!,2024-07-26
+9,Peri Peri Fries,3,Acceptable quality.,2024-02-27
+9,Peri Peri Fries,4,Highly recommended!,2024-02-08
+9,Peri Peri Fries,1,Mediocre at best.,2024-03-28
+9,Peri Peri Fries,3,Average experience.,2024-02-22
+9,Peri Peri Fries,5,Best in town!,2024-06-11
+9,Peri Peri Fries,4,Superb taste and quality.,2024-05-27
+9,Peri Peri Fries,4,Highly recommended!,2024-12-10
+9,Peri Peri Fries,3,Acceptable quality.,2024-04-04
+9,Peri Peri Fries,5,Superb taste and quality.,2024-05-10
+9,Peri Peri Fries,1,Very bland taste.,2024-03-26
+9,Peri Peri Fries,4,Will order again!,2024-01-30
+10,Onion Rings,4,Will order again!,2024-01-24
+10,Onion Rings,4,Delicious and fresh.,2024-10-03
+10,Onion Rings,3,It was okay.,2024-03-19
+10,Onion Rings,4,Amazing flavour profile.,2024-07-22
+10,Onion Rings,5,My favourite item on the menu.,2024-12-04
+10,Onion Rings,4,Best in town!,2024-01-14
+10,Onion Rings,3,It was okay.,2024-09-07
+10,Onion Rings,3,Average experience.,2024-01-26
+10,Onion Rings,5,Best in town!,2024-08-31
+10,Onion Rings,4,Best in town!,2024-09-06
+10,Onion Rings,4,Superb taste and quality.,2024-05-12
+10,Onion Rings,4,Great value for money.,2024-11-30
+10,Onion Rings,2,Needs improvement.,2024-07-13
+10,Onion Rings,4,Amazing flavour profile.,2024-02-21
+10,Onion Rings,4,Perfectly cooked.,2024-02-04
+10,Onion Rings,5,Absolutely loved it!,2024-09-17
+10,Onion Rings,5,Great value for money.,2024-11-14
+10,Onion Rings,5,Perfectly cooked.,2024-05-07
+10,Onion Rings,5,Perfectly cooked.,2024-02-16
+10,Onion Rings,5,Great value for money.,2024-01-21
+10,Onion Rings,4,My favourite item on the menu.,2024-10-03
+10,Onion Rings,4,Perfectly cooked.,2024-11-20
+10,Onion Rings,5,Amazing flavour profile.,2024-04-19
+10,Onion Rings,5,Absolutely loved it!,2024-02-20
+10,Onion Rings,1,Portion size too small.,2024-07-05
+10,Onion Rings,5,Superb taste and quality.,2024-08-19
+11,Coke,5,Amazing flavour profile.,2024-11-12
+11,Coke,4,Will order again!,2024-06-22
+11,Coke,4,Perfectly cooked.,2024-01-25
+11,Coke,2,Disappointed with quality.,2024-06-21
+11,Coke,5,Delicious and fresh.,2024-12-04
+11,Coke,3,Decent but not great.,2024-08-31
+11,Coke,3,Average experience.,2024-05-26
+11,Coke,5,Amazing flavour profile.,2024-07-06
+11,Coke,5,Absolutely loved it!,2024-05-06
+11,Coke,5,Highly recommended!,2024-10-22
+11,Coke,4,Will order again!,2024-06-18
+11,Coke,4,My favourite item on the menu.,2024-08-28
+11,Coke,5,Will order again!,2024-05-01
+11,Coke,5,Highly recommended!,2024-12-07
+11,Coke,4,Best in town!,2024-10-15
+11,Coke,1,Portion size too small.,2024-06-12
+11,Coke,5,My favourite item on the menu.,2024-04-13
+11,Coke,4,My favourite item on the menu.,2024-08-06
+11,Coke,3,Nothing special but fine.,2024-11-14
+11,Coke,5,Absolutely loved it!,2024-11-07
+11,Coke,5,Absolutely loved it!,2024-08-23
+11,Coke,3,Decent but not great.,2024-03-27
+11,Coke,5,Delicious and fresh.,2024-09-12
+11,Coke,4,Superb taste and quality.,2024-01-08
+11,Coke,3,It was okay.,2024-05-26
+11,Coke,5,Perfectly cooked.,2024-06-04
+11,Coke,4,Will order again!,2024-10-31
+11,Coke,2,Needs improvement.,2024-07-04
+11,Coke,4,Absolutely loved it!,2024-12-06
+11,Coke,5,Superb taste and quality.,2024-05-23
+11,Coke,4,Delicious and fresh.,2024-11-23
+11,Coke,4,Will order again!,2024-03-05
+11,Coke,4,Perfectly cooked.,2024-07-24
+11,Coke,1,Disappointed with quality.,2024-03-10
+11,Coke,5,Best in town!,2024-07-01
+11,Coke,5,Delicious and fresh.,2024-12-05
+11,Coke,4,Great value for money.,2024-09-18
+11,Coke,5,Best in town!,2024-07-31
+11,Coke,5,Superb taste and quality.,2024-01-24
+11,Coke,4,Great value for money.,2024-07-19
+11,Coke,5,Highly recommended!,2024-01-04
+11,Coke,5,Great value for money.,2024-04-27
+11,Coke,4,Delicious and fresh.,2024-09-06
+11,Coke,4,Best in town!,2024-02-11
+11,Coke,4,My favourite item on the menu.,2024-02-03
+11,Coke,5,Absolutely loved it!,2024-10-04
+11,Coke,5,Great value for money.,2024-06-16
+12,Pepsi,3,It was okay.,2024-05-08
+12,Pepsi,4,Amazing flavour profile.,2024-07-22
+12,Pepsi,2,Disappointed with quality.,2024-08-03
+12,Pepsi,4,Superb taste and quality.,2024-10-01
+12,Pepsi,5,Amazing flavour profile.,2024-09-06
+12,Pepsi,4,Perfectly cooked.,2024-09-15
+12,Pepsi,5,Best in town!,2024-08-30
+12,Pepsi,4,Highly recommended!,2024-10-02
+12,Pepsi,5,Delicious and fresh.,2024-08-06
+12,Pepsi,5,Superb taste and quality.,2024-11-21
+12,Pepsi,1,Mediocre at best.,2024-06-17
+12,Pepsi,2,Needs improvement.,2024-10-08
+12,Pepsi,5,Superb taste and quality.,2024-10-10
+12,Pepsi,4,Great value for money.,2024-12-27
+12,Pepsi,4,Will order again!,2024-02-12
+12,Pepsi,4,Highly recommended!,2024-09-17
+12,Pepsi,5,Great value for money.,2024-06-11
+12,Pepsi,4,Highly recommended!,2024-12-15
+12,Pepsi,4,My favourite item on the menu.,2024-01-21
+12,Pepsi,4,Perfectly cooked.,2024-06-22
+12,Pepsi,4,Superb taste and quality.,2024-12-08
+12,Pepsi,3,Acceptable quality.,2024-07-10
+12,Pepsi,5,Great value for money.,2024-04-28
+12,Pepsi,5,Highly recommended!,2024-12-27
+12,Pepsi,4,Delicious and fresh.,2024-02-06
+12,Pepsi,5,Perfectly cooked.,2024-08-06
+12,Pepsi,4,Highly recommended!,2024-08-20
+12,Pepsi,2,Very bland taste.,2024-11-24
+12,Pepsi,4,My favourite item on the menu.,2024-03-23
+12,Pepsi,4,Amazing flavour profile.,2024-10-16
+12,Pepsi,4,Superb taste and quality.,2024-01-30
+12,Pepsi,5,Will order again!,2024-08-18
+12,Pepsi,5,Amazing flavour profile.,2024-03-17
+12,Pepsi,1,Cold when delivered.,2024-06-15
+12,Pepsi,4,Best in town!,2024-02-22
+12,Pepsi,4,Great value for money.,2024-07-28
+12,Pepsi,1,Mediocre at best.,2024-11-20
+13,Mango Lassi,4,Best in town!,2024-03-23
+13,Mango Lassi,3,Average experience.,2024-06-17
+13,Mango Lassi,5,Superb taste and quality.,2024-04-17
+13,Mango Lassi,4,Best in town!,2024-04-25
+13,Mango Lassi,3,It was okay.,2024-05-14
+13,Mango Lassi,4,Will order again!,2024-07-02
+13,Mango Lassi,5,Superb taste and quality.,2024-06-15
+13,Mango Lassi,5,Will order again!,2024-09-13
+13,Mango Lassi,5,Will order again!,2024-01-05
+13,Mango Lassi,5,My favourite item on the menu.,2024-08-07
+13,Mango Lassi,4,Best in town!,2024-05-12
+13,Mango Lassi,4,Highly recommended!,2024-12-23
+13,Mango Lassi,5,Absolutely loved it!,2024-10-17
+13,Mango Lassi,1,Disappointed with quality.,2024-10-01
+13,Mango Lassi,5,Absolutely loved it!,2024-01-21
+13,Mango Lassi,1,Disappointed with quality.,2024-08-02
+13,Mango Lassi,4,Delicious and fresh.,2024-08-26
+13,Mango Lassi,4,Superb taste and quality.,2024-09-18
+13,Mango Lassi,5,Great value for money.,2024-06-06
+13,Mango Lassi,5,Amazing flavour profile.,2024-02-05
+13,Mango Lassi,4,Will order again!,2024-09-10
+13,Mango Lassi,5,My favourite item on the menu.,2024-06-25
+13,Mango Lassi,1,Needs improvement.,2024-05-31
+13,Mango Lassi,5,Will order again!,2024-06-30
+13,Mango Lassi,2,Very bland taste.,2024-03-19
+13,Mango Lassi,3,Acceptable quality.,2024-02-29
+13,Mango Lassi,4,Best in town!,2024-07-07
+13,Mango Lassi,3,Average experience.,2024-10-26
+13,Mango Lassi,5,Will order again!,2024-09-03
+13,Mango Lassi,2,Needs improvement.,2024-08-25
+13,Mango Lassi,5,My favourite item on the menu.,2024-02-29
+13,Mango Lassi,4,Great value for money.,2024-03-10
+13,Mango Lassi,5,Best in town!,2024-04-18
+13,Mango Lassi,4,Delicious and fresh.,2024-12-08
+14,Cold Coffee,5,Highly recommended!,2024-12-15
+14,Cold Coffee,1,Portion size too small.,2024-08-24
+14,Cold Coffee,5,Great value for money.,2024-06-06
+14,Cold Coffee,4,Superb taste and quality.,2024-04-23
+14,Cold Coffee,4,Superb taste and quality.,2024-07-11
+14,Cold Coffee,4,Delicious and fresh.,2024-09-06
+14,Cold Coffee,5,Absolutely loved it!,2024-08-21
+14,Cold Coffee,4,Best in town!,2024-02-18
+14,Cold Coffee,5,Best in town!,2024-04-23
+14,Cold Coffee,2,Took forever to arrive.,2024-12-15
+14,Cold Coffee,3,Acceptable quality.,2024-09-12
+14,Cold Coffee,4,Delicious and fresh.,2024-09-07
+14,Cold Coffee,4,Absolutely loved it!,2024-11-22
+14,Cold Coffee,3,Average experience.,2024-02-23
+14,Cold Coffee,4,My favourite item on the menu.,2024-05-23
+14,Cold Coffee,4,My favourite item on the menu.,2024-12-21
+14,Cold Coffee,4,Amazing flavour profile.,2024-10-13
+14,Cold Coffee,3,Decent but not great.,2024-11-08
+14,Cold Coffee,5,Best in town!,2024-11-27
+14,Cold Coffee,3,Acceptable quality.,2024-07-20
+14,Cold Coffee,1,Cold when delivered.,2024-05-28
+14,Cold Coffee,5,My favourite item on the menu.,2024-04-20
+14,Cold Coffee,5,Perfectly cooked.,2024-07-01
+14,Cold Coffee,5,Absolutely loved it!,2024-02-04
+14,Cold Coffee,3,Acceptable quality.,2024-12-09
+14,Cold Coffee,5,Delicious and fresh.,2024-05-14
+15,Fresh Lime Soda,4,Amazing flavour profile.,2024-06-27
+15,Fresh Lime Soda,2,Would not order again.,2024-06-21
+15,Fresh Lime Soda,4,Best in town!,2024-01-04
+15,Fresh Lime Soda,2,Needs improvement.,2024-07-17
+15,Fresh Lime Soda,4,Amazing flavour profile.,2024-09-06
+15,Fresh Lime Soda,2,Needs improvement.,2024-05-28
+15,Fresh Lime Soda,5,Perfectly cooked.,2024-12-13
+15,Fresh Lime Soda,5,Amazing flavour profile.,2024-02-21
+15,Fresh Lime Soda,4,Will order again!,2024-02-06
+15,Fresh Lime Soda,1,Not worth the price.,2024-11-23
+15,Fresh Lime Soda,5,Superb taste and quality.,2024-10-06
+15,Fresh Lime Soda,5,Absolutely loved it!,2024-11-19
+15,Fresh Lime Soda,4,Best in town!,2024-11-21
+15,Fresh Lime Soda,4,Great value for money.,2024-03-08
+15,Fresh Lime Soda,2,Very bland taste.,2024-01-04
+15,Fresh Lime Soda,1,Mediocre at best.,2024-10-04
+15,Fresh Lime Soda,4,Highly recommended!,2024-06-30
+15,Fresh Lime Soda,3,It was okay.,2024-01-31
+15,Fresh Lime Soda,4,Superb taste and quality.,2024-08-08
+15,Fresh Lime Soda,4,Will order again!,2024-06-26
+15,Fresh Lime Soda,5,Perfectly cooked.,2024-12-28
+15,Fresh Lime Soda,4,Superb taste and quality.,2024-07-15
+15,Fresh Lime Soda,5,Will order again!,2024-03-25
+15,Fresh Lime Soda,5,Perfectly cooked.,2024-05-16
+15,Fresh Lime Soda,4,Delicious and fresh.,2024-08-23
+15,Fresh Lime Soda,2,Took forever to arrive.,2024-07-14
+15,Fresh Lime Soda,4,Amazing flavour profile.,2024-03-14
+15,Fresh Lime Soda,5,My favourite item on the menu.,2024-10-20
+15,Fresh Lime Soda,5,Highly recommended!,2024-01-05
+15,Fresh Lime Soda,5,Great value for money.,2024-12-13
+15,Fresh Lime Soda,4,Highly recommended!,2024-03-13
+15,Fresh Lime Soda,5,Perfectly cooked.,2024-09-25
+15,Fresh Lime Soda,5,Best in town!,2024-10-14
+15,Fresh Lime Soda,5,Amazing flavour profile.,2024-12-07
+15,Fresh Lime Soda,5,Perfectly cooked.,2024-02-12
+15,Fresh Lime Soda,4,Perfectly cooked.,2024-11-21
+15,Fresh Lime Soda,3,Average experience.,2024-08-25
+15,Fresh Lime Soda,4,Absolutely loved it!,2024-06-05
+15,Fresh Lime Soda,4,Absolutely loved it!,2024-12-17
+15,Fresh Lime Soda,5,My favourite item on the menu.,2024-03-07
+15,Fresh Lime Soda,4,Best in town!,2024-03-28
+15,Fresh Lime Soda,4,Best in town!,2024-10-06
+15,Fresh Lime Soda,3,Average experience.,2024-04-20
+15,Fresh Lime Soda,4,Will order again!,2024-12-22
+15,Fresh Lime Soda,5,Will order again!,2024-03-06
+15,Fresh Lime Soda,4,My favourite item on the menu.,2024-04-16
+16,Chocolate Lava Cake,4,Highly recommended!,2024-04-30
+16,Chocolate Lava Cake,5,Will order again!,2024-04-28
+16,Chocolate Lava Cake,5,Delicious and fresh.,2024-05-13
+16,Chocolate Lava Cake,5,My favourite item on the menu.,2024-05-11
+16,Chocolate Lava Cake,4,Perfectly cooked.,2024-01-16
+16,Chocolate Lava Cake,3,It was okay.,2024-11-04
+16,Chocolate Lava Cake,5,Great value for money.,2024-02-13
+16,Chocolate Lava Cake,4,Will order again!,2024-02-01
+16,Chocolate Lava Cake,3,Nothing special but fine.,2024-02-23
+16,Chocolate Lava Cake,5,Delicious and fresh.,2024-12-20
+16,Chocolate Lava Cake,5,Great value for money.,2024-05-18
+16,Chocolate Lava Cake,3,It was okay.,2024-07-05
+16,Chocolate Lava Cake,5,Amazing flavour profile.,2024-10-03
+16,Chocolate Lava Cake,2,Needs improvement.,2024-10-27
+16,Chocolate Lava Cake,5,Best in town!,2024-05-10
+16,Chocolate Lava Cake,1,Needs improvement.,2024-07-28
+16,Chocolate Lava Cake,5,Absolutely loved it!,2024-09-27
+16,Chocolate Lava Cake,5,My favourite item on the menu.,2024-09-14
+16,Chocolate Lava Cake,4,Superb taste and quality.,2024-07-19
+16,Chocolate Lava Cake,4,Superb taste and quality.,2024-12-09
+16,Chocolate Lava Cake,4,Will order again!,2024-06-28
+16,Chocolate Lava Cake,3,Nothing special but fine.,2024-08-13
+16,Chocolate Lava Cake,4,Perfectly cooked.,2024-08-27
+16,Chocolate Lava Cake,4,My favourite item on the menu.,2024-05-30
+16,Chocolate Lava Cake,4,Will order again!,2024-10-24
+16,Chocolate Lava Cake,3,Nothing special but fine.,2024-06-23
+16,Chocolate Lava Cake,1,Needs improvement.,2024-04-17
+16,Chocolate Lava Cake,3,Average experience.,2024-03-07
+16,Chocolate Lava Cake,5,Highly recommended!,2024-06-08
+16,Chocolate Lava Cake,5,Will order again!,2024-04-05
+16,Chocolate Lava Cake,5,Will order again!,2024-02-16
+16,Chocolate Lava Cake,4,Absolutely loved it!,2024-11-09
+16,Chocolate Lava Cake,5,Perfectly cooked.,2024-03-30
+16,Chocolate Lava Cake,3,It was okay.,2024-05-20
+17,Gulab Jamun,4,Delicious and fresh.,2024-12-18
+17,Gulab Jamun,4,Absolutely loved it!,2024-12-24
+17,Gulab Jamun,3,Average experience.,2024-08-21
+17,Gulab Jamun,5,Highly recommended!,2024-11-14
+17,Gulab Jamun,3,Decent but not great.,2024-05-09
+17,Gulab Jamun,2,Needs improvement.,2024-05-05
+17,Gulab Jamun,4,Best in town!,2024-07-11
+17,Gulab Jamun,3,Decent but not great.,2024-02-04
+17,Gulab Jamun,5,Perfectly cooked.,2024-11-23
+17,Gulab Jamun,4,Best in town!,2024-08-27
+17,Gulab Jamun,3,Average experience.,2024-09-04
+17,Gulab Jamun,5,My favourite item on the menu.,2024-04-21
+17,Gulab Jamun,2,Mediocre at best.,2024-06-12
+17,Gulab Jamun,5,Perfectly cooked.,2024-09-17
+17,Gulab Jamun,3,Nothing special but fine.,2024-07-01
+17,Gulab Jamun,4,My favourite item on the menu.,2024-11-14
+17,Gulab Jamun,4,Delicious and fresh.,2024-06-25
+17,Gulab Jamun,5,Superb taste and quality.,2024-10-18
+17,Gulab Jamun,4,Absolutely loved it!,2024-11-23
+17,Gulab Jamun,3,Nothing special but fine.,2024-09-18
+17,Gulab Jamun,5,Superb taste and quality.,2024-02-22
+17,Gulab Jamun,5,Great value for money.,2024-11-22
+17,Gulab Jamun,5,Amazing flavour profile.,2024-09-25
+17,Gulab Jamun,5,Best in town!,2024-07-28
+17,Gulab Jamun,4,My favourite item on the menu.,2024-02-28
+17,Gulab Jamun,5,Highly recommended!,2024-06-09
+17,Gulab Jamun,1,Mediocre at best.,2024-02-10
+17,Gulab Jamun,2,Took forever to arrive.,2024-06-29
+17,Gulab Jamun,4,Delicious and fresh.,2024-01-23
+17,Gulab Jamun,4,Great value for money.,2024-10-31
+17,Gulab Jamun,5,Delicious and fresh.,2024-10-14
+17,Gulab Jamun,4,Amazing flavour profile.,2024-07-14
+17,Gulab Jamun,5,Delicious and fresh.,2024-07-09
+17,Gulab Jamun,4,Amazing flavour profile.,2024-01-15
+17,Gulab Jamun,2,Very bland taste.,2024-09-14
+17,Gulab Jamun,4,Will order again!,2024-10-30
+17,Gulab Jamun,4,Absolutely loved it!,2024-02-10
+17,Gulab Jamun,5,My favourite item on the menu.,2024-09-16
+17,Gulab Jamun,3,It was okay.,2024-07-01
+17,Gulab Jamun,5,Will order again!,2024-11-27
+17,Gulab Jamun,5,Will order again!,2024-01-31
+17,Gulab Jamun,4,Perfectly cooked.,2024-11-23
+17,Gulab Jamun,5,Delicious and fresh.,2024-02-19
+17,Gulab Jamun,4,Highly recommended!,2024-08-01
+18,Ice Cream Sundae,1,Too spicy for me.,2024-05-06
+18,Ice Cream Sundae,4,Will order again!,2024-07-26
+18,Ice Cream Sundae,5,Will order again!,2024-02-04
+18,Ice Cream Sundae,5,Great value for money.,2024-12-29
+18,Ice Cream Sundae,4,Amazing flavour profile.,2024-01-01
+18,Ice Cream Sundae,5,Best in town!,2024-03-29
+18,Ice Cream Sundae,4,Delicious and fresh.,2024-01-17
+18,Ice Cream Sundae,5,Highly recommended!,2024-05-06
+18,Ice Cream Sundae,2,Portion size too small.,2024-07-06
+18,Ice Cream Sundae,5,Will order again!,2024-03-02
+18,Ice Cream Sundae,5,Best in town!,2024-01-19
+18,Ice Cream Sundae,5,Best in town!,2024-06-02
+18,Ice Cream Sundae,4,Amazing flavour profile.,2024-11-21
+18,Ice Cream Sundae,2,Mediocre at best.,2024-12-30
+18,Ice Cream Sundae,4,Best in town!,2024-02-11
+18,Ice Cream Sundae,4,Delicious and fresh.,2024-01-30
+18,Ice Cream Sundae,5,Great value for money.,2024-07-21
+18,Ice Cream Sundae,3,It was okay.,2024-02-06
+18,Ice Cream Sundae,4,My favourite item on the menu.,2024-08-20
+18,Ice Cream Sundae,5,Delicious and fresh.,2024-10-16
+18,Ice Cream Sundae,4,Superb taste and quality.,2024-04-17
+18,Ice Cream Sundae,4,Perfectly cooked.,2024-06-03
+18,Ice Cream Sundae,5,Perfectly cooked.,2024-11-13
+18,Ice Cream Sundae,3,Acceptable quality.,2024-02-24
+18,Ice Cream Sundae,3,It was okay.,2024-03-17
+18,Ice Cream Sundae,4,Highly recommended!,2024-01-02
+18,Ice Cream Sundae,5,Amazing flavour profile.,2024-10-24
+18,Ice Cream Sundae,4,Great value for money.,2024-02-22
+18,Ice Cream Sundae,3,It was okay.,2024-06-24
+18,Ice Cream Sundae,4,Absolutely loved it!,2024-08-18
+18,Ice Cream Sundae,5,My favourite item on the menu.,2024-05-10
+18,Ice Cream Sundae,5,Highly recommended!,2024-02-26
+18,Ice Cream Sundae,5,My favourite item on the menu.,2024-12-20
+18,Ice Cream Sundae,2,Needs improvement.,2024-05-18
+18,Ice Cream Sundae,3,Acceptable quality.,2024-12-19
+18,Ice Cream Sundae,2,Very bland taste.,2024-05-31
+18,Ice Cream Sundae,5,Best in town!,2024-11-11
+18,Ice Cream Sundae,4,Absolutely loved it!,2024-08-27
+18,Ice Cream Sundae,5,Absolutely loved it!,2024-08-13
+18,Ice Cream Sundae,5,Great value for money.,2024-06-26
+18,Ice Cream Sundae,5,Superb taste and quality.,2024-05-21
+18,Ice Cream Sundae,4,Great value for money.,2024-01-28
+18,Ice Cream Sundae,3,Decent but not great.,2024-08-15
+18,Ice Cream Sundae,5,My favourite item on the menu.,2024-12-17
+19,Paneer Tikka,2,Cold when delivered.,2024-01-28
+19,Paneer Tikka,4,My favourite item on the menu.,2024-09-05
+19,Paneer Tikka,2,Disappointed with quality.,2024-08-17
+19,Paneer Tikka,4,Great value for money.,2024-05-10
+19,Paneer Tikka,5,Perfectly cooked.,2024-03-03
+19,Paneer Tikka,5,Amazing flavour profile.,2024-01-20
+19,Paneer Tikka,4,Highly recommended!,2024-06-01
+19,Paneer Tikka,5,Delicious and fresh.,2024-01-04
+19,Paneer Tikka,5,Superb taste and quality.,2024-04-08
+19,Paneer Tikka,1,Would not order again.,2024-05-21
+19,Paneer Tikka,4,Highly recommended!,2024-02-22
+19,Paneer Tikka,1,Cold when delivered.,2024-05-11
+19,Paneer Tikka,3,Nothing special but fine.,2024-06-26
+19,Paneer Tikka,5,Will order again!,2024-04-27
+19,Paneer Tikka,4,Best in town!,2024-06-21
+19,Paneer Tikka,3,Average experience.,2024-10-16
+19,Paneer Tikka,5,Will order again!,2024-06-08
+19,Paneer Tikka,5,My favourite item on the menu.,2024-09-23
+19,Paneer Tikka,5,Superb taste and quality.,2024-11-29
+19,Paneer Tikka,5,Best in town!,2024-03-25
+19,Paneer Tikka,3,Average experience.,2024-04-23
+19,Paneer Tikka,4,Will order again!,2024-04-03
+19,Paneer Tikka,4,Highly recommended!,2024-05-13
+19,Paneer Tikka,5,Amazing flavour profile.,2024-01-04
+19,Paneer Tikka,3,Acceptable quality.,2024-05-10
+20,Chicken Wings,5,Best in town!,2024-09-01
+20,Chicken Wings,5,Perfectly cooked.,2024-09-27
+20,Chicken Wings,5,Highly recommended!,2024-06-20
+20,Chicken Wings,3,Decent but not great.,2024-02-12
+20,Chicken Wings,5,Will order again!,2024-01-24
+20,Chicken Wings,1,Too spicy for me.,2024-01-07
+20,Chicken Wings,5,Best in town!,2024-12-04
+20,Chicken Wings,5,Will order again!,2024-01-25
+20,Chicken Wings,3,Acceptable quality.,2024-09-02
+20,Chicken Wings,5,Superb taste and quality.,2024-06-03
+20,Chicken Wings,4,Best in town!,2024-07-02
+20,Chicken Wings,5,Absolutely loved it!,2024-03-05
+20,Chicken Wings,2,Mediocre at best.,2024-05-02
+20,Chicken Wings,4,My favourite item on the menu.,2024-07-12
+20,Chicken Wings,4,Great value for money.,2024-11-23
+20,Chicken Wings,5,My favourite item on the menu.,2024-06-22
+20,Chicken Wings,4,Amazing flavour profile.,2024-06-04
+20,Chicken Wings,5,Amazing flavour profile.,2024-10-22
+20,Chicken Wings,4,Perfectly cooked.,2024-12-21
+20,Chicken Wings,2,Would not order again.,2024-12-29
+20,Chicken Wings,5,Great value for money.,2024-05-30
+20,Chicken Wings,5,Perfectly cooked.,2024-05-06
+20,Chicken Wings,5,Amazing flavour profile.,2024-07-18
+20,Chicken Wings,4,Best in town!,2024-09-08
+20,Chicken Wings,5,Amazing flavour profile.,2024-06-08
+20,Chicken Wings,5,Will order again!,2024-10-04
+20,Chicken Wings,3,Acceptable quality.,2024-11-27
+20,Chicken Wings,4,My favourite item on the menu.,2024-02-25
+20,Chicken Wings,4,My favourite item on the menu.,2024-07-23
+20,Chicken Wings,3,Average experience.,2024-04-04
+20,Chicken Wings,5,Absolutely loved it!,2024-11-04
+20,Chicken Wings,2,Took forever to arrive.,2024-05-12
+20,Chicken Wings,5,My favourite item on the menu.,2024-09-18
+20,Chicken Wings,3,Acceptable quality.,2024-08-25
+20,Chicken Wings,4,Perfectly cooked.,2024-12-12
+20,Chicken Wings,5,Amazing flavour profile.,2024-02-28
+20,Chicken Wings,2,Too spicy for me.,2024-01-17
+20,Chicken Wings,5,My favourite item on the menu.,2024-07-09
+20,Chicken Wings,5,Highly recommended!,2024-07-22
+20,Chicken Wings,4,Will order again!,2024-08-05
+21,Veg Spring Rolls,5,Great value for money.,2024-11-01
+21,Veg Spring Rolls,5,Highly recommended!,2024-07-01
+21,Veg Spring Rolls,5,Perfectly cooked.,2024-02-21
+21,Veg Spring Rolls,3,Decent but not great.,2024-05-13
+21,Veg Spring Rolls,5,My favourite item on the menu.,2024-03-25
+21,Veg Spring Rolls,5,Best in town!,2024-04-23
+21,Veg Spring Rolls,4,Amazing flavour profile.,2024-06-15
+21,Veg Spring Rolls,4,Perfectly cooked.,2024-02-25
+21,Veg Spring Rolls,4,Superb taste and quality.,2024-03-19
+21,Veg Spring Rolls,3,Decent but not great.,2024-01-27
+21,Veg Spring Rolls,4,Great value for money.,2024-09-06
+21,Veg Spring Rolls,4,Perfectly cooked.,2024-10-17
+21,Veg Spring Rolls,4,My favourite item on the menu.,2024-07-05
+21,Veg Spring Rolls,5,My favourite item on the menu.,2024-02-12
+21,Veg Spring Rolls,3,Acceptable quality.,2024-10-07
+21,Veg Spring Rolls,5,Best in town!,2024-06-01
+21,Veg Spring Rolls,4,Great value for money.,2024-07-14
+21,Veg Spring Rolls,4,Amazing flavour profile.,2024-07-15
+21,Veg Spring Rolls,4,Best in town!,2024-09-17
+21,Veg Spring Rolls,4,Perfectly cooked.,2024-12-10
+21,Veg Spring Rolls,3,Acceptable quality.,2024-02-21
+21,Veg Spring Rolls,5,Amazing flavour profile.,2024-04-24
+21,Veg Spring Rolls,5,Best in town!,2024-06-22
+21,Veg Spring Rolls,5,Will order again!,2024-11-09
+21,Veg Spring Rolls,1,Would not order again.,2024-02-13
+21,Veg Spring Rolls,5,Delicious and fresh.,2024-12-25
+21,Veg Spring Rolls,4,Superb taste and quality.,2024-08-03
+21,Veg Spring Rolls,4,Great value for money.,2024-05-14
+21,Veg Spring Rolls,5,Highly recommended!,2024-09-25
+21,Veg Spring Rolls,5,Superb taste and quality.,2024-08-18
+21,Veg Spring Rolls,3,It was okay.,2024-08-22
+21,Veg Spring Rolls,2,Very bland taste.,2024-02-19
+21,Veg Spring Rolls,4,Great value for money.,2024-05-08
+21,Veg Spring Rolls,5,Superb taste and quality.,2024-03-14
+21,Veg Spring Rolls,4,Amazing flavour profile.,2024-09-12
+21,Veg Spring Rolls,5,Delicious and fresh.,2024-09-15
+21,Veg Spring Rolls,5,Highly recommended!,2024-12-17
+21,Veg Spring Rolls,2,Very bland taste.,2024-06-24
+21,Veg Spring Rolls,3,Acceptable quality.,2024-10-11
+21,Veg Spring Rolls,5,Great value for money.,2024-01-11
+22,Garlic Bread,5,Delicious and fresh.,2024-10-22
+22,Garlic Bread,2,Needs improvement.,2024-10-25
+22,Garlic Bread,4,Amazing flavour profile.,2024-09-30
+22,Garlic Bread,5,Delicious and fresh.,2024-03-03
+22,Garlic Bread,5,Great value for money.,2024-03-27
+22,Garlic Bread,4,Great value for money.,2024-03-08
+22,Garlic Bread,3,Nothing special but fine.,2024-06-07
+22,Garlic Bread,1,Took forever to arrive.,2024-02-11
+22,Garlic Bread,5,Will order again!,2024-09-25
+22,Garlic Bread,5,Superb taste and quality.,2024-10-16
+22,Garlic Bread,5,Best in town!,2024-11-28
+22,Garlic Bread,4,Superb taste and quality.,2024-02-29
+22,Garlic Bread,1,Would not order again.,2024-06-25
+22,Garlic Bread,4,Great value for money.,2024-04-24
+22,Garlic Bread,5,Superb taste and quality.,2024-10-17
+22,Garlic Bread,5,Absolutely loved it!,2024-01-16
+22,Garlic Bread,4,Amazing flavour profile.,2024-04-01
+22,Garlic Bread,4,Absolutely loved it!,2024-03-02
+22,Garlic Bread,5,Will order again!,2024-10-04
+22,Garlic Bread,5,Great value for money.,2024-12-07
+22,Garlic Bread,5,Amazing flavour profile.,2024-11-23
+22,Garlic Bread,4,Will order again!,2024-07-23
+22,Garlic Bread,5,Best in town!,2024-02-21
+22,Garlic Bread,5,Absolutely loved it!,2024-09-19
+22,Garlic Bread,2,Cold when delivered.,2024-08-10
+22,Garlic Bread,4,Absolutely loved it!,2024-05-17
+22,Garlic Bread,5,Will order again!,2024-10-23
+22,Garlic Bread,4,Highly recommended!,2024-11-02
+22,Garlic Bread,1,Would not order again.,2024-06-13
+22,Garlic Bread,4,Absolutely loved it!,2024-07-17
+22,Garlic Bread,4,Superb taste and quality.,2024-03-22
+22,Garlic Bread,3,Average experience.,2024-10-18
+22,Garlic Bread,5,Great value for money.,2024-09-29
+22,Garlic Bread,4,Highly recommended!,2024-07-22
+22,Garlic Bread,5,Delicious and fresh.,2024-10-02
+22,Garlic Bread,5,My favourite item on the menu.,2024-05-24
+23,Cheese Garlic Bread,5,Great value for money.,2024-02-08
+23,Cheese Garlic Bread,5,Delicious and fresh.,2024-03-17
+23,Cheese Garlic Bread,3,Acceptable quality.,2024-07-13
+23,Cheese Garlic Bread,1,Needs improvement.,2024-11-25
+23,Cheese Garlic Bread,3,Nothing special but fine.,2024-01-22
+23,Cheese Garlic Bread,5,Will order again!,2024-08-25
+23,Cheese Garlic Bread,3,Average experience.,2024-03-12
+23,Cheese Garlic Bread,4,Best in town!,2024-07-14
+23,Cheese Garlic Bread,2,Would not order again.,2024-09-22
+23,Cheese Garlic Bread,5,Superb taste and quality.,2024-08-30
+23,Cheese Garlic Bread,2,Took forever to arrive.,2024-08-28
+23,Cheese Garlic Bread,2,Mediocre at best.,2024-03-23
+23,Cheese Garlic Bread,5,Superb taste and quality.,2024-05-23
+23,Cheese Garlic Bread,4,Perfectly cooked.,2024-06-03
+23,Cheese Garlic Bread,4,Absolutely loved it!,2024-01-27
+23,Cheese Garlic Bread,4,Great value for money.,2024-07-29
+23,Cheese Garlic Bread,2,Mediocre at best.,2024-10-20
+23,Cheese Garlic Bread,5,Superb taste and quality.,2024-05-05
+23,Cheese Garlic Bread,5,Superb taste and quality.,2024-11-18
+23,Cheese Garlic Bread,4,Absolutely loved it!,2024-03-03
+23,Cheese Garlic Bread,4,My favourite item on the menu.,2024-09-14
+23,Cheese Garlic Bread,4,My favourite item on the menu.,2024-08-20
+23,Cheese Garlic Bread,5,Highly recommended!,2024-09-26
+23,Cheese Garlic Bread,5,Best in town!,2024-03-11
+23,Cheese Garlic Bread,4,Highly recommended!,2024-06-21
+23,Cheese Garlic Bread,5,Amazing flavour profile.,2024-04-17
+23,Cheese Garlic Bread,1,Mediocre at best.,2024-02-08
+23,Cheese Garlic Bread,5,Amazing flavour profile.,2024-10-15
+23,Cheese Garlic Bread,3,Nothing special but fine.,2024-01-12
+23,Cheese Garlic Bread,3,Acceptable quality.,2024-12-18
+23,Cheese Garlic Bread,5,Delicious and fresh.,2024-11-19
+23,Cheese Garlic Bread,4,Highly recommended!,2024-11-24
+23,Cheese Garlic Bread,5,Great value for money.,2024-03-08
+23,Cheese Garlic Bread,5,Best in town!,2024-07-20
+23,Cheese Garlic Bread,4,Highly recommended!,2024-09-25
+23,Cheese Garlic Bread,1,Would not order again.,2024-08-19
+23,Cheese Garlic Bread,2,Very bland taste.,2024-10-08
+23,Cheese Garlic Bread,4,Superb taste and quality.,2024-10-05
+23,Cheese Garlic Bread,1,Too spicy for me.,2024-07-25
+23,Cheese Garlic Bread,5,Will order again!,2024-01-21
+23,Cheese Garlic Bread,4,My favourite item on the menu.,2024-06-21
+23,Cheese Garlic Bread,4,My favourite item on the menu.,2024-06-11
+23,Cheese Garlic Bread,4,Best in town!,2024-12-19
+23,Cheese Garlic Bread,4,Best in town!,2024-07-19
+23,Cheese Garlic Bread,3,Acceptable quality.,2024-12-07
+23,Cheese Garlic Bread,5,Best in town!,2024-11-12
+23,Cheese Garlic Bread,3,Decent but not great.,2024-03-31
+23,Cheese Garlic Bread,3,It was okay.,2024-05-25
+23,Cheese Garlic Bread,5,Will order again!,2024-02-19
+24,Pasta Arrabiata,3,Acceptable quality.,2024-10-19
+24,Pasta Arrabiata,4,Will order again!,2024-01-16
+24,Pasta Arrabiata,4,Superb taste and quality.,2024-08-16
+24,Pasta Arrabiata,4,Best in town!,2024-09-12
+24,Pasta Arrabiata,5,Delicious and fresh.,2024-03-30
+24,Pasta Arrabiata,3,Average experience.,2024-08-17
+24,Pasta Arrabiata,5,Amazing flavour profile.,2024-04-21
+24,Pasta Arrabiata,5,Highly recommended!,2024-12-28
+24,Pasta Arrabiata,5,Amazing flavour profile.,2024-01-04
+24,Pasta Arrabiata,2,Needs improvement.,2024-03-07
+24,Pasta Arrabiata,4,Amazing flavour profile.,2024-03-07
+24,Pasta Arrabiata,5,Absolutely loved it!,2024-02-04
+24,Pasta Arrabiata,3,Nothing special but fine.,2024-01-08
+24,Pasta Arrabiata,5,Perfectly cooked.,2024-08-30
+24,Pasta Arrabiata,5,Absolutely loved it!,2024-12-04
+24,Pasta Arrabiata,4,Perfectly cooked.,2024-01-26
+24,Pasta Arrabiata,5,Highly recommended!,2024-12-27
+24,Pasta Arrabiata,4,Delicious and fresh.,2024-02-11
+24,Pasta Arrabiata,5,Amazing flavour profile.,2024-03-20
+24,Pasta Arrabiata,4,Best in town!,2024-07-29
+24,Pasta Arrabiata,4,Great value for money.,2024-11-15
+24,Pasta Arrabiata,3,Decent but not great.,2024-08-09
+24,Pasta Arrabiata,4,Delicious and fresh.,2024-05-02
+24,Pasta Arrabiata,4,Absolutely loved it!,2024-12-16
+24,Pasta Arrabiata,3,Decent but not great.,2024-10-14
+24,Pasta Arrabiata,3,Decent but not great.,2024-08-10
+25,White Sauce Pasta,4,Best in town!,2024-12-25
+25,White Sauce Pasta,4,Great value for money.,2024-02-01
+25,White Sauce Pasta,4,My favourite item on the menu.,2024-02-09
+25,White Sauce Pasta,5,Perfectly cooked.,2024-08-03
+25,White Sauce Pasta,2,Took forever to arrive.,2024-10-01
+25,White Sauce Pasta,2,Very bland taste.,2024-11-26
+25,White Sauce Pasta,2,Mediocre at best.,2024-12-24
+25,White Sauce Pasta,5,Amazing flavour profile.,2024-05-27
+25,White Sauce Pasta,5,Will order again!,2024-10-23
+25,White Sauce Pasta,3,Decent but not great.,2024-02-02
+25,White Sauce Pasta,5,Highly recommended!,2024-09-15
+25,White Sauce Pasta,4,Perfectly cooked.,2024-12-12
+25,White Sauce Pasta,4,Amazing flavour profile.,2024-04-17
+25,White Sauce Pasta,5,Will order again!,2024-01-22
+25,White Sauce Pasta,2,Not worth the price.,2024-12-14
+25,White Sauce Pasta,4,Superb taste and quality.,2024-12-18
+25,White Sauce Pasta,2,Not worth the price.,2024-09-03
+25,White Sauce Pasta,3,Decent but not great.,2024-03-13
+25,White Sauce Pasta,5,Highly recommended!,2024-06-02
+25,White Sauce Pasta,5,Highly recommended!,2024-09-22
+25,White Sauce Pasta,3,It was okay.,2024-02-16
+25,White Sauce Pasta,5,Great value for money.,2024-05-16
+25,White Sauce Pasta,2,Cold when delivered.,2024-10-01
+25,White Sauce Pasta,3,Average experience.,2024-05-08
+25,White Sauce Pasta,3,Decent but not great.,2024-09-05
+25,White Sauce Pasta,4,Great value for money.,2024-11-02
+25,White Sauce Pasta,5,Delicious and fresh.,2024-09-10
+25,White Sauce Pasta,4,Superb taste and quality.,2024-05-14
+25,White Sauce Pasta,4,Highly recommended!,2024-01-23
+25,White Sauce Pasta,3,Acceptable quality.,2024-03-07
+25,White Sauce Pasta,4,Best in town!,2024-02-11
+25,White Sauce Pasta,2,Very bland taste.,2024-07-10
+25,White Sauce Pasta,4,Delicious and fresh.,2024-11-01
+25,White Sauce Pasta,5,Absolutely loved it!,2024-05-29
+25,White Sauce Pasta,5,Amazing flavour profile.,2024-08-15
+25,White Sauce Pasta,5,Will order again!,2024-05-02
+25,White Sauce Pasta,5,Delicious and fresh.,2024-01-15
+25,White Sauce Pasta,5,Will order again!,2024-06-03
+25,White Sauce Pasta,3,It was okay.,2024-06-13
+25,White Sauce Pasta,5,My favourite item on the menu.,2024-04-14
+25,White Sauce Pasta,2,Mediocre at best.,2024-03-21
+25,White Sauce Pasta,4,Superb taste and quality.,2024-05-30
+25,White Sauce Pasta,4,Delicious and fresh.,2024-10-07
+25,White Sauce Pasta,4,Highly recommended!,2024-08-09
+25,White Sauce Pasta,5,Superb taste and quality.,2024-11-08
+25,White Sauce Pasta,4,Highly recommended!,2024-08-06
+25,White Sauce Pasta,5,Highly recommended!,2024-12-25
+25,White Sauce Pasta,3,Nothing special but fine.,2024-03-05
+26,Dal Tadka,5,Great value for money.,2024-03-28
+26,Dal Tadka,5,Highly recommended!,2024-07-06
+26,Dal Tadka,5,Superb taste and quality.,2024-11-17
+26,Dal Tadka,2,Very bland taste.,2024-12-18
+26,Dal Tadka,5,Great value for money.,2024-02-02
+26,Dal Tadka,1,Not worth the price.,2024-09-26
+26,Dal Tadka,5,Will order again!,2024-06-25
+26,Dal Tadka,5,Will order again!,2024-04-18
+26,Dal Tadka,1,Took forever to arrive.,2024-02-19
+26,Dal Tadka,2,Mediocre at best.,2024-10-12
+26,Dal Tadka,3,Average experience.,2024-03-01
+26,Dal Tadka,4,Will order again!,2024-09-15
+26,Dal Tadka,4,Absolutely loved it!,2024-06-07
+26,Dal Tadka,5,My favourite item on the menu.,2024-01-13
+26,Dal Tadka,5,Great value for money.,2024-08-02
+26,Dal Tadka,4,Perfectly cooked.,2024-01-23
+26,Dal Tadka,4,Amazing flavour profile.,2024-06-20
+26,Dal Tadka,5,Delicious and fresh.,2024-08-31
+26,Dal Tadka,5,Absolutely loved it!,2024-05-12
+26,Dal Tadka,2,Not worth the price.,2024-05-24
+26,Dal Tadka,4,Absolutely loved it!,2024-09-25
+26,Dal Tadka,5,Superb taste and quality.,2024-10-05
+26,Dal Tadka,5,Perfectly cooked.,2024-03-05
+26,Dal Tadka,4,Will order again!,2024-03-25
+26,Dal Tadka,5,Superb taste and quality.,2024-05-10
+26,Dal Tadka,4,Best in town!,2024-04-28
+26,Dal Tadka,5,Perfectly cooked.,2024-10-09
+26,Dal Tadka,5,Will order again!,2024-12-15
+26,Dal Tadka,5,Absolutely loved it!,2024-04-20
+26,Dal Tadka,4,Highly recommended!,2024-01-08
+26,Dal Tadka,1,Would not order again.,2024-04-19
+26,Dal Tadka,4,Will order again!,2024-04-11
+26,Dal Tadka,4,Absolutely loved it!,2024-08-11
+26,Dal Tadka,3,Average experience.,2024-12-08
+26,Dal Tadka,2,Took forever to arrive.,2024-08-30
+26,Dal Tadka,5,Superb taste and quality.,2024-09-28
+26,Dal Tadka,3,Acceptable quality.,2024-07-20
+26,Dal Tadka,5,Great value for money.,2024-02-19
+26,Dal Tadka,4,Great value for money.,2024-04-25
+26,Dal Tadka,4,Great value for money.,2024-04-22
+26,Dal Tadka,5,Great value for money.,2024-10-26
+26,Dal Tadka,5,Superb taste and quality.,2024-10-20
+26,Dal Tadka,3,Average experience.,2024-06-26
+26,Dal Tadka,5,Highly recommended!,2024-05-26
+26,Dal Tadka,5,Great value for money.,2024-04-29
+26,Dal Tadka,3,Decent but not great.,2024-01-29
+26,Dal Tadka,4,Absolutely loved it!,2024-04-21
+26,Dal Tadka,5,Absolutely loved it!,2024-12-07
+27,Paneer Butter Masala,5,Perfectly cooked.,2024-10-07
+27,Paneer Butter Masala,5,Superb taste and quality.,2024-03-01
+27,Paneer Butter Masala,4,Superb taste and quality.,2024-06-28
+27,Paneer Butter Masala,3,It was okay.,2024-08-08
+27,Paneer Butter Masala,2,Disappointed with quality.,2024-07-03
+27,Paneer Butter Masala,5,Superb taste and quality.,2024-12-05
+27,Paneer Butter Masala,1,Needs improvement.,2024-11-01
+27,Paneer Butter Masala,4,Delicious and fresh.,2024-10-18
+27,Paneer Butter Masala,5,Great value for money.,2024-05-02
+27,Paneer Butter Masala,4,Best in town!,2024-05-01
+27,Paneer Butter Masala,3,Decent but not great.,2024-11-10
+27,Paneer Butter Masala,5,Superb taste and quality.,2024-07-14
+27,Paneer Butter Masala,5,Perfectly cooked.,2024-06-21
+27,Paneer Butter Masala,4,Superb taste and quality.,2024-06-23
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-03-21
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-11-22
+27,Paneer Butter Masala,4,Perfectly cooked.,2024-04-07
+27,Paneer Butter Masala,4,Great value for money.,2024-09-10
+27,Paneer Butter Masala,5,Amazing flavour profile.,2024-12-22
+27,Paneer Butter Masala,3,Acceptable quality.,2024-07-08
+27,Paneer Butter Masala,2,Disappointed with quality.,2024-05-23
+27,Paneer Butter Masala,4,Delicious and fresh.,2024-10-06
+27,Paneer Butter Masala,3,Average experience.,2024-10-31
+27,Paneer Butter Masala,2,Mediocre at best.,2024-02-28
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-02-28
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-08-20
+27,Paneer Butter Masala,4,Superb taste and quality.,2024-04-25
+27,Paneer Butter Masala,4,Absolutely loved it!,2024-08-18
+27,Paneer Butter Masala,5,Delicious and fresh.,2024-12-17
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-02-21
+27,Paneer Butter Masala,5,Superb taste and quality.,2024-04-22
+27,Paneer Butter Masala,5,Highly recommended!,2024-05-03
+27,Paneer Butter Masala,4,Amazing flavour profile.,2024-10-16
+27,Paneer Butter Masala,4,Will order again!,2024-02-18
+27,Paneer Butter Masala,4,Best in town!,2024-11-29
+27,Paneer Butter Masala,5,Amazing flavour profile.,2024-08-25
+27,Paneer Butter Masala,5,Perfectly cooked.,2024-04-13
+27,Paneer Butter Masala,2,Took forever to arrive.,2024-03-08
+27,Paneer Butter Masala,5,Superb taste and quality.,2024-07-11
+27,Paneer Butter Masala,2,Disappointed with quality.,2024-12-04
+27,Paneer Butter Masala,3,It was okay.,2024-11-24
+27,Paneer Butter Masala,5,Absolutely loved it!,2024-03-09
+27,Paneer Butter Masala,4,Best in town!,2024-09-09
+27,Paneer Butter Masala,5,Perfectly cooked.,2024-10-03
+27,Paneer Butter Masala,2,Would not order again.,2024-06-24
+27,Paneer Butter Masala,1,Not worth the price.,2024-04-04
+28,Butter Naan,4,Great value for money.,2024-01-07
+28,Butter Naan,5,Superb taste and quality.,2024-10-29
+28,Butter Naan,4,Highly recommended!,2024-12-26
+28,Butter Naan,4,Great value for money.,2024-03-10
+28,Butter Naan,5,Perfectly cooked.,2024-02-11
+28,Butter Naan,5,Absolutely loved it!,2024-12-28
+28,Butter Naan,5,My favourite item on the menu.,2024-06-08
+28,Butter Naan,3,Average experience.,2024-10-26
+28,Butter Naan,3,Acceptable quality.,2024-12-29
+28,Butter Naan,4,Delicious and fresh.,2024-07-17
+28,Butter Naan,5,Great value for money.,2024-05-26
+28,Butter Naan,4,Amazing flavour profile.,2024-04-05
+28,Butter Naan,4,Amazing flavour profile.,2024-08-01
+28,Butter Naan,5,Best in town!,2024-11-12
+28,Butter Naan,5,Will order again!,2024-01-03
+28,Butter Naan,4,Delicious and fresh.,2024-07-06
+28,Butter Naan,5,Highly recommended!,2024-01-03
+28,Butter Naan,5,Perfectly cooked.,2024-04-06
+28,Butter Naan,5,Best in town!,2024-01-06
+28,Butter Naan,4,Great value for money.,2024-11-15
+28,Butter Naan,4,Delicious and fresh.,2024-07-04
+28,Butter Naan,5,Superb taste and quality.,2024-09-18
+28,Butter Naan,5,My favourite item on the menu.,2024-09-21
+28,Butter Naan,4,Great value for money.,2024-04-22
+28,Butter Naan,3,Nothing special but fine.,2024-04-15
+28,Butter Naan,2,Too spicy for me.,2024-11-18
+28,Butter Naan,5,Will order again!,2024-11-07
+28,Butter Naan,1,Not worth the price.,2024-01-26
+28,Butter Naan,4,Absolutely loved it!,2024-04-23
+29,Jeera Rice,2,Very bland taste.,2024-11-25
+29,Jeera Rice,4,Highly recommended!,2024-06-25
+29,Jeera Rice,4,Amazing flavour profile.,2024-08-27
+29,Jeera Rice,4,My favourite item on the menu.,2024-03-27
+29,Jeera Rice,2,Mediocre at best.,2024-04-20
+29,Jeera Rice,4,Great value for money.,2024-05-27
+29,Jeera Rice,3,It was okay.,2024-06-19
+29,Jeera Rice,3,Average experience.,2024-11-20
+29,Jeera Rice,5,Perfectly cooked.,2024-06-30
+29,Jeera Rice,1,Cold when delivered.,2024-03-16
+29,Jeera Rice,5,Superb taste and quality.,2024-03-15
+29,Jeera Rice,4,Superb taste and quality.,2024-10-12
+29,Jeera Rice,2,Mediocre at best.,2024-02-11
+29,Jeera Rice,3,Nothing special but fine.,2024-11-30
+29,Jeera Rice,2,Took forever to arrive.,2024-12-16
+29,Jeera Rice,4,Absolutely loved it!,2024-09-08
+29,Jeera Rice,3,Decent but not great.,2024-09-05
+29,Jeera Rice,2,Mediocre at best.,2024-04-24
+29,Jeera Rice,4,Great value for money.,2024-03-13
+29,Jeera Rice,4,My favourite item on the menu.,2024-09-23
+29,Jeera Rice,5,Best in town!,2024-11-19
+29,Jeera Rice,5,Superb taste and quality.,2024-08-15
+29,Jeera Rice,3,Decent but not great.,2024-03-26
+29,Jeera Rice,3,Decent but not great.,2024-03-20
+29,Jeera Rice,5,Highly recommended!,2024-02-01
+29,Jeera Rice,4,Great value for money.,2024-05-02
+29,Jeera Rice,5,Will order again!,2024-09-01
+29,Jeera Rice,5,Great value for money.,2024-01-15
+29,Jeera Rice,3,Average experience.,2024-06-24
+29,Jeera Rice,4,Amazing flavour profile.,2024-04-02
+29,Jeera Rice,4,Superb taste and quality.,2024-01-26
+29,Jeera Rice,3,Decent but not great.,2024-03-02
+29,Jeera Rice,1,Very bland taste.,2024-09-15
+29,Jeera Rice,4,Great value for money.,2024-10-01
+29,Jeera Rice,5,Perfectly cooked.,2024-12-15
+29,Jeera Rice,5,Great value for money.,2024-04-30
+29,Jeera Rice,5,Superb taste and quality.,2024-12-29
+29,Jeera Rice,3,Decent but not great.,2024-09-06
+29,Jeera Rice,5,Great value for money.,2024-10-23
+29,Jeera Rice,1,Needs improvement.,2024-05-12
+29,Jeera Rice,5,Highly recommended!,2024-02-16
+29,Jeera Rice,4,Delicious and fresh.,2024-04-13
+29,Jeera Rice,5,Will order again!,2024-05-31
+29,Jeera Rice,5,My favourite item on the menu.,2024-03-17
+30,Veg Thali,5,My favourite item on the menu.,2024-02-18
+30,Veg Thali,3,Average experience.,2024-05-13
+30,Veg Thali,4,Best in town!,2024-08-29
+30,Veg Thali,2,Took forever to arrive.,2024-06-13
+30,Veg Thali,4,My favourite item on the menu.,2024-04-07
+30,Veg Thali,4,Superb taste and quality.,2024-03-02
+30,Veg Thali,5,Delicious and fresh.,2024-11-27
+30,Veg Thali,4,Highly recommended!,2024-12-06
+30,Veg Thali,2,Cold when delivered.,2024-01-29
+30,Veg Thali,5,Great value for money.,2024-10-16
+30,Veg Thali,3,Decent but not great.,2024-11-12
+30,Veg Thali,5,My favourite item on the menu.,2024-07-03
+30,Veg Thali,3,Average experience.,2024-12-25
+30,Veg Thali,2,Too spicy for me.,2024-02-24
+30,Veg Thali,4,Superb taste and quality.,2024-04-02
+30,Veg Thali,5,Highly recommended!,2024-05-22
+30,Veg Thali,4,Highly recommended!,2024-05-20
+30,Veg Thali,4,Perfectly cooked.,2024-10-24
+30,Veg Thali,5,Amazing flavour profile.,2024-03-17
+30,Veg Thali,5,Absolutely loved it!,2024-09-06
+30,Veg Thali,4,Best in town!,2024-04-26
+30,Veg Thali,4,Best in town!,2024-07-31
+30,Veg Thali,4,Best in town!,2024-07-10
+30,Veg Thali,5,Best in town!,2024-09-10
+30,Veg Thali,2,Very bland taste.,2024-05-29
+30,Veg Thali,4,Absolutely loved it!,2024-09-12
+30,Veg Thali,2,Not worth the price.,2024-11-07
